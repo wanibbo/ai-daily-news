@@ -1,6 +1,6 @@
 {
-  "update_time": "2026-11-29T05:07:38.863896",
-  "total_items": 24,
+  "update_time": "2026-11-30T05:45:59.330082",
+  "total_items": 22,
   "top_items": [
     {
       "title": "陶哲轩下场验证黎曼猜想！“AI批量吐证明就像发电厂排核废料”",
@@ -21,39 +21,39 @@
       "importance_score": 8
     },
     {
-      "title": "机器人的商场生意，到底谁在挣钱？",
+      "title": "A股午评：创业板指探底回升半日涨2.77%，全市场超百股涨停，半导体、物理AI、HBM等概念走强",
       "source": "界面新闻",
-      "url": "https://www.jiemian.com/article/15378205.html",
-      "publish_time": "2026-11-26",
+      "url": "https://www.jiemian.com/article/15389418.html",
+      "publish_time": "2026-11-30",
       "category": "AI 产业",
-      "summary": "从3C到新能源汽车，如今机器人门店也开始进商场，但在个人购买需求有限的当下，第三方经销商还在通过租赁和企业项目寻找收入 | 机器人品牌和经销商陆续把门店开进商场，但要复制新能源汽车的线下零售生意，眼下并不容易 | 界面新闻记者近日探访上海几",
+      "summary": "11月30日，A股三大指数早盘集体上涨，截至午间收盘，上证指数涨1",
       "importance_score": 8
     },
     {
-      "title": "200亿美元…史上最贵AI自媒体",
+      "title": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/513577.html",
-      "publish_time": "2026-11-28",
+      "url": "https://www.qbitai.com/2026/11/513824.html",
+      "publish_time": "2026-11-30",
       "category": "AI 综合",
-      "summary": "这可能是有史以来，ROI（投资回报率）最高的个人博客 | 这可能是有史以来，ROI（投资回报率）最高的个人博客 | 作者叫Chris Olah，没有本科学位，没有博士头衔，甚至连大一都没读完就搞自媒体去了",
+      "summary": "人类花167年才搞定了黎曼猜想的第一步，结果续集在一个普通的周日晚上突然就发布了",
       "importance_score": 9
     },
     {
-      "title": "机器人也有“三折叠”了！明年量产进家庭",
+      "title": "3年20倍，自动驾驶卡车开始收「复利」",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/513654.html",
-      "publish_time": "2026-11-29",
+      "url": "https://www.qbitai.com/2026/11/513789.html",
+      "publish_time": "2026-11-30",
       "category": "AI 综合",
-      "summary": "在中国国际高新技术成果交易会（高交会）现场，具身智能企业依然在卖力地展示最新绝活",
+      "summary": "原本深耕乘用车智驾的团队开始切入商用车赛道，发布会一场接一场，方法论也高度相似：通用模型、场景复用、摊薄成本 | 以赛道头部玩家嬴彻科技为例：其前装量产智能重卡的系统商业运营里程在8月底累计突破10亿公里；而到10月底，这个数字已经更...",
       "importance_score": 9
     },
     {
-      "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+      "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/513627.html",
+      "url": "https://www.qbitai.com/2026/11/513767.html",
       "publish_time": "2026-11-29",
       "category": "AI 综合",
-      "summary": "一水 发自 凹非寺 量子位|公众号QbitAI 匿名审稿这事儿，今后怕是要被Claude给搅黄了",
+      "summary": "文婷 发自 凹非寺 量子位|公众号QbitAI 如果你是一个优秀的学生，现在最好的选择就是直接辍学，并加入AI实验室 | 刚刚，亲手造出o1的OpenAI科学家、卡内基梅隆大学博士Noam Brown在一场名为「No Limit」的扑克机器",
       "importance_score": 9
     },
     {
@@ -75,21 +75,21 @@
       "importance_score": 9
     },
     {
-      "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/513611.html",
-      "publish_time": "2026-11-29",
-      "category": "AI 综合",
-      "summary": "这两天，海外开发者社区炸了锅，多方指控直指Anthropic—— 只要你用Claude开发机器学习相关项目，它就会想尽办法破坏工作",
-      "importance_score": 9
-    },
-    {
       "title": "AI 3D界的“X光”来了！一图直出巴洛克雕塑，3D打印开箱即用",
       "source": "量子位",
       "url": "https://www.qbitai.com/2026/11/512981.html",
       "publish_time": "2026-11-26",
       "category": "AI 综合",
       "summary": "结果展开思考过程一看，好嘛，原来它自觉调用了VAST的开源模型TripoSR",
+      "importance_score": 9
+    },
+    {
+      "title": "GPT-6.2 Astra再次暴击具身模型：16项任务成功率较GPT-6 Astra翻倍",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/511779.html",
+      "publish_time": "2026-11-21",
+      "category": "AI 综合",
+      "summary": "衡宇 发自 凹非寺量子位 | 公众号 QbitAI GPT-6 | 2 Astra又给具身智能上强度了，狠狠来了一计天马流星拳 | 机器人基础设施公司XDOF的最新实测中，GPT-6",
       "importance_score": 9
     }
   ]
