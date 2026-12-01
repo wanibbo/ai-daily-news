@@ -1,14 +1,14 @@
 {
-  "update_time": "2026-11-30T05:45:59.330082",
+  "update_time": "2026-12-01T13:47:51.586435",
   "total_items": 22,
   "top_items": [
     {
-      "title": "陶哲轩下场验证黎曼猜想！“AI批量吐证明就像发电厂排核废料”",
+      "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/513075.html",
-      "publish_time": "2026-11-27",
+      "url": "https://www.qbitai.com/2026/12/514272.html",
+      "publish_time": "2026-12-01",
       "category": "AI 综合",
-      "summary": "听雨 发自 凹非寺量子位 | 公众号QbitAI 就在黎曼猜想证明公布前几天，陶哲轩在哈佛一场活动上发布了对AI数学的最新表态—— AI公司为了测模型，批量生成难以消化的数学证明，就像发电厂产生了「核废料」 | 但别误会，他不是完全反对AI",
+      "summary": "喏，AI 3D头部玩家影眸Hyper3D刚刚上线了两项新功能： Hyper3D Low-Poly（智能低模生成），以及Hyper3D Rigging（智能绑定）",
       "importance_score": 9
     },
     {
@@ -21,66 +21,57 @@
       "importance_score": 8
     },
     {
-      "title": "A股午评：创业板指探底回升半日涨2.77%，全市场超百股涨停，半导体、物理AI、HBM等概念走强",
-      "source": "界面新闻",
-      "url": "https://www.jiemian.com/article/15389418.html",
-      "publish_time": "2026-11-30",
-      "category": "AI 产业",
-      "summary": "11月30日，A股三大指数早盘集体上涨，截至午间收盘，上证指数涨1",
-      "importance_score": 8
-    },
-    {
-      "title": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
+      "title": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/513824.html",
-      "publish_time": "2026-11-30",
+      "url": "https://www.qbitai.com/2026/12/514008.html",
+      "publish_time": "2026-12-01",
       "category": "AI 综合",
-      "summary": "人类花167年才搞定了黎曼猜想的第一步，结果续集在一个普通的周日晚上突然就发布了",
+      "summary": "要知道，就在一年前，腾讯游戏学堂举办第一届初光AI游戏论坛时，Gemini 3都还没发布",
       "importance_score": 9
     },
     {
-      "title": "3年20倍，自动驾驶卡车开始收「复利」",
+      "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/513789.html",
-      "publish_time": "2026-11-30",
+      "url": "https://www.qbitai.com/2026/12/514071.html",
+      "publish_time": "2026-12-01",
       "category": "AI 综合",
-      "summary": "原本深耕乘用车智驾的团队开始切入商用车赛道，发布会一场接一场，方法论也高度相似：通用模型、场景复用、摊薄成本 | 以赛道头部玩家嬴彻科技为例：其前装量产智能重卡的系统商业运营里程在8月底累计突破10亿公里；而到10月底，这个数字已经更...",
+      "summary": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场 当两者相遇，一个问题摆到了台前：AI能不能真正走进工厂，帮助更多国家、更多企业把创新做成产品 | 大模型陪你聊天、写代码、画图、剪视频，甚至操控机器人翻跟头 | 热闹归热闹，可走进一间",
       "importance_score": 9
     },
     {
-      "title": "o1之父劝优秀学生抓紧辍学，“等毕业再来搞AI就晚了！”",
+      "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/513767.html",
-      "publish_time": "2026-11-29",
+      "url": "https://www.qbitai.com/2026/12/514133.html",
+      "publish_time": "2026-12-01",
       "category": "AI 综合",
-      "summary": "文婷 发自 凹非寺 量子位|公众号QbitAI 如果你是一个优秀的学生，现在最好的选择就是直接辍学，并加入AI实验室 | 刚刚，亲手造出o1的OpenAI科学家、卡内基梅隆大学博士Noam Brown在一场名为「No Limit」的扑克机器",
+      "summary": "梗图、论文、CAD工程图全能重绘，还能拆开改 好家伙，连这种让人CPU干烧的梗图，AI都能一笔一画地临摹了 | 丢给AI，短短几秒，人家愣是用代码重新画了一遍 | 本以为又是什么照片秒变插画的新玩法，结果仔细一看，诶—— 我狠狠检查了一下S",
       "importance_score": 9
     },
     {
-      "title": "刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑",
+      "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/513227.html",
-      "publish_time": "2026-11-27",
+      "url": "https://www.qbitai.com/2026/12/514127.html",
+      "publish_time": "2026-12-01",
       "category": "AI 综合",
-      "summary": "不ber，让机器人在场景里找个东西怎么就这么难",
+      "summary": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划 12 月 1 日，哔哩哔哩（以下简称“B站”）宣布推出AI开源先锋计划，面向AI开发者与AI研究员提供亿级流量与生态资源专项扶持 | 加入计划的开发者在 B站发布视频或图文，均有机会...",
       "importance_score": 9
     },
     {
-      "title": "顶尖商用级AI视频每秒只要5毛！中国开源新势力拿下全球第一",
+      "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/512916.html",
-      "publish_time": "2026-11-26",
+      "url": "https://www.qbitai.com/2026/12/514193.html",
+      "publish_time": "2026-12-01",
       "category": "AI 综合",
-      "summary": "衡宇 发自 凹非寺量子位 | 公众号 QbitAI 现在，花一杯奶茶钱，能生成什么质量的AI视频 | 下面这条1080p的视频，生成价格是15元人民币 | 这是一条单次生成出来的30秒原片，不是后期剪辑的哦～ 在权威评测机构Artifici",
+      "summary": "Jay发自 凹非寺 量子位|公众号QbitAI 刚刚，悄悄杀入OpenCode日榜前三的神秘模型HungerG，终于揭开真身了—— Step 5，阶跃星辰全新旗舰基座模型，正式发布 | 这也是继Step 5 Preview之后，阶跃面向Ag",
       "importance_score": 9
     },
     {
-      "title": "AI 3D界的“X光”来了！一图直出巴洛克雕塑，3D打印开箱即用",
+      "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/512981.html",
-      "publish_time": "2026-11-26",
+      "url": "https://www.qbitai.com/2026/12/514115.html",
+      "publish_time": "2026-12-01",
       "category": "AI 综合",
-      "summary": "结果展开思考过程一看，好嘛，原来它自觉调用了VAST的开源模型TripoSR",
+      "summary": "一个尚未公开的内部研究版Claude模型，在没有任何人类预设定理的情况下，在格密码（Lattice Cryptography）领域拿下了四项理论突破 | 由于突破过于敏感，Anthropic在11月16日就将草案秘密呈交给了全球顶尖密...",
       "importance_score": 9
     },
     {
@@ -90,6 +81,15 @@
       "publish_time": "2026-11-21",
       "category": "AI 综合",
       "summary": "衡宇 发自 凹非寺量子位 | 公众号 QbitAI GPT-6 | 2 Astra又给具身智能上强度了，狠狠来了一计天马流星拳 | 机器人基础设施公司XDOF的最新实测中，GPT-6",
+      "importance_score": 9
+    },
+    {
+      "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514239.html",
+      "publish_time": "2026-12-01",
+      "category": "AI 综合",
+      "summary": "车上做决定和车下改模型，可以沿着同一条记录往回查 自动驾驶有两项绕不开的约束 | 训练时，真正暴露系统能力边界的驾驶经验稀少，发现、标注和复核一次都要付出成本 | 开车时，每个决策都有时限，模型必须在有限的算力下选定动作",
       "importance_score": 9
     }
   ]
