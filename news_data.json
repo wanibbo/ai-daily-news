@@ -1,7 +1,61 @@
 {
-  "update_time": "2026-12-01T13:47:51.586435",
-  "total_items": 22,
+  "update_time": "2026-12-02T19:44:49.101462",
+  "total_items": 25,
   "top_items": [
+    {
+      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514404.html",
+      "publish_time": "2026-12-02",
+      "category": "AI 综合",
+      "summary": "就在刚刚，云计算一哥（亚马逊云科技）很突然地就发了自家首个开源的前沿模型——Amazon Ergo",
+      "importance_score": 10
+    },
+    {
+      "title": "阿里云刘伟光：AI Coding 在企业中的价值远未释放，还需放大器去扩大空间",
+      "source": "InfoQ",
+      "url": "https://www.infoq.cn/article/7mg1N4TmoEDyseG4w738",
+      "publish_time": "2026-12-02",
+      "category": "AI 技术",
+      "summary": "阿里最新发布的 Qwen4-max，具有高效推理、代码高质量理解生成及拆解任务、调用工具并编排执行的 Agentic 能力，可支撑大型软件工程中的跨文件协同、复杂系统分析与长程任务执行 | 同时，Qoder 作为先进的 Coding ...",
+      "importance_score": 8
+    },
+    {
+      "title": "AI把云计算带入新的竞争阶段",
+      "source": "界面新闻",
+      "url": "https://www.jiemian.com/article/15397109.html",
+      "publish_time": "2026-12-02",
+      "category": "AI 产业",
+      "summary": "2024年，亚马逊云科技的发布重点是基础模型和自研芯片，探讨的是模型能力和算力规模 | 2025年，Agent成为主角，亚马逊云科技发布了覆盖自主编程、安全和DevOps的三款前沿智能体",
+      "importance_score": 8
+    },
+    {
+      "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514400.html",
+      "publish_time": "2026-12-02",
+      "category": "AI 综合",
+      "summary": "近日，OmAI联汇再获资本青睐，宣布完成新一轮融资，本轮融资获得多家产业资本及专业投资机构的共同支持 | 这是公司继此前今年8月份数亿元融资后再度获得资本市场认可，进一步助其加速领跑物理AI基础模型，也充分彰显了其技术路线的前瞻性、商...",
+      "importance_score": 9
+    },
+    {
+      "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514522.html",
+      "publish_time": "2026-12-02",
+      "category": "AI 综合",
+      "summary": "播的内容既不是火箭发射，也不是新版FSD路测，而是今天刚上线的暴雪《暗黑破坏神IV》第16赛季Tyrael’s Gambit",
+      "importance_score": 9
+    },
+    {
+      "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514331.html",
+      "publish_time": "2026-12-02",
+      "category": "AI 综合",
+      "summary": "GTC DC上，英伟达官宣新一代旗舰开源模型Nemotron 4，主攻Coding和Agent | 与此同时，英伟达首次推出了一款专门承担决策任务的8B模型，Nemotron 3 | 英伟达生成式AI软件副总裁Kari Briski重...",
+      "importance_score": 9
+    },
     {
       "title": "让怪兽在游戏中跳“闪身步”，总共分几步？",
       "source": "量子位",
@@ -12,30 +66,21 @@
       "importance_score": 9
     },
     {
-      "title": "“我比黄仁勋更早看到英伟达的未来”！AI 教父回击黄仁勋，直言大规模失业是 AI 巨头赚钱的副作用",
-      "source": "InfoQ",
-      "url": "https://www.infoq.cn/article/6i2DoIJiaTcKyR0UyurQ",
-      "publish_time": "2026-11-25",
-      "category": "AI 技术",
-      "summary": "“他说我的预测全错了，但早在 2009 年，我就告诉上千名机器学习研究人员，想做神经网络，就必须购买英伟达的芯片 | ” 在最新一场公开对谈中，诺贝尔物理学奖得主、“AI 教父” Geoffrey Hinton（辛顿）罕见地正面回击了黄仁勋",
-      "importance_score": 8
-    },
-    {
-      "title": "AI游戏狂飙后，我在武汉看到了游戏工业新的方向",
+      "title": "啥？连影视飓风也开始做benchmark了？",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/514008.html",
-      "publish_time": "2026-12-01",
+      "url": "https://www.qbitai.com/2026/12/514496.html",
+      "publish_time": "2026-12-02",
       "category": "AI 综合",
-      "summary": "要知道，就在一年前，腾讯游戏学堂举办第一届初光AI游戏论坛时，Gemini 3都还没发布",
+      "summary": "最新消息，影视飓风联合国科大、南洋理工大学、上海交大、复旦、南大等机构，推出了一个多模态大模型评测基准「MediaStormBench」",
       "importance_score": 9
     },
     {
-      "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
+      "title": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/514071.html",
-      "publish_time": "2026-12-01",
+      "url": "https://www.qbitai.com/2026/12/514512.html",
+      "publish_time": "2026-12-02",
       "category": "AI 综合",
-      "summary": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场 当两者相遇，一个问题摆到了台前：AI能不能真正走进工厂，帮助更多国家、更多企业把创新做成产品 | 大模型陪你聊天、写代码、画图、剪视频，甚至操控机器人翻跟头 | 热闹归热闹，可走进一间",
+      "summary": "如果只选一场大会，一次性看懂中国人工智能的全貌—— 2026中国人工智能大会暨全国人工智能学院院长（系主任）年会，12月5日-6日落地四川成都空港国际会议中心 | 中国人工智能大会由中国人工智能学会于2015年发起，是我国人工智能领域的重要",
       "importance_score": 9
     },
     {
@@ -45,51 +90,6 @@
       "publish_time": "2026-12-01",
       "category": "AI 综合",
       "summary": "梗图、论文、CAD工程图全能重绘，还能拆开改 好家伙，连这种让人CPU干烧的梗图，AI都能一笔一画地临摹了 | 丢给AI，短短几秒，人家愣是用代码重新画了一遍 | 本以为又是什么照片秒变插画的新玩法，结果仔细一看，诶—— 我狠狠检查了一下S",
-      "importance_score": 9
-    },
-    {
-      "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/514127.html",
-      "publish_time": "2026-12-01",
-      "category": "AI 综合",
-      "summary": "12 月 1 日，哔哩哔哩宣布推出AI开源先锋计划 12 月 1 日，哔哩哔哩（以下简称“B站”）宣布推出AI开源先锋计划，面向AI开发者与AI研究员提供亿级流量与生态资源专项扶持 | 加入计划的开发者在 B站发布视频或图文，均有机会...",
-      "importance_score": 9
-    },
-    {
-      "title": "阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/514193.html",
-      "publish_time": "2026-12-01",
-      "category": "AI 综合",
-      "summary": "Jay发自 凹非寺 量子位|公众号QbitAI 刚刚，悄悄杀入OpenCode日榜前三的神秘模型HungerG，终于揭开真身了—— Step 5，阶跃星辰全新旗舰基座模型，正式发布 | 这也是继Step 5 Preview之后，阶跃面向Ag",
-      "importance_score": 9
-    },
-    {
-      "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/514115.html",
-      "publish_time": "2026-12-01",
-      "category": "AI 综合",
-      "summary": "一个尚未公开的内部研究版Claude模型，在没有任何人类预设定理的情况下，在格密码（Lattice Cryptography）领域拿下了四项理论突破 | 由于突破过于敏感，Anthropic在11月16日就将草案秘密呈交给了全球顶尖密...",
-      "importance_score": 9
-    },
-    {
-      "title": "GPT-6.2 Astra再次暴击具身模型：16项任务成功率较GPT-6 Astra翻倍",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/511779.html",
-      "publish_time": "2026-11-21",
-      "category": "AI 综合",
-      "summary": "衡宇 发自 凹非寺量子位 | 公众号 QbitAI GPT-6 | 2 Astra又给具身智能上强度了，狠狠来了一计天马流星拳 | 机器人基础设施公司XDOF的最新实测中，GPT-6",
-      "importance_score": 9
-    },
-    {
-      "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/514239.html",
-      "publish_time": "2026-12-01",
-      "category": "AI 综合",
-      "summary": "车上做决定和车下改模型，可以沿着同一条记录往回查 自动驾驶有两项绕不开的约束 | 训练时，真正暴露系统能力边界的驾驶经验稀少，发现、标注和复核一次都要付出成本 | 开车时，每个决策都有时限，模型必须在有限的算力下选定动作",
       "importance_score": 9
     }
   ]

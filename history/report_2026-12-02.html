@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 日报简讯 - 2026-12-02</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: linear-gradient(135deg, #1e3a5f 0%, #2d5a87 100%);
+            min-height: 100vh;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+            padding: 10px;
+        }
+        .container { max-width: 1100px; margin: 0 auto; display: flex; gap: 16px; }
+        .main-content { flex: 1; }
+        .sidebar {
+            width: 220px;
+            flex-shrink: 0;
+        }
+        .header-card {
+            background: rgba(255,255,255,0.98);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 14px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            text-align: center;
+        }
+        .header-title {
+            font-size: 26px;
+            font-weight: bold;
+            background: linear-gradient(135deg, #1e3a5f, #2d5a87);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 6px;
+        }
+        .history-card {
+            background: rgba(255,255,255,0.95);
+            border-radius: 12px;
+            padding: 16px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            position: sticky;
+            top: 10px;
+        }
+        .history-title {
+            font-size: 16px;
+            font-weight: bold;
+            color: #1e3a5f;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #e0e7ff;
+        }
+        .history-link {
+            display: block;
+            padding: 8px 12px;
+            margin-bottom: 6px;
+            background: #f8fafc;
+            border-radius: 6px;
+            color: #2d5a87;
+            text-decoration: none;
+            font-size: 13px;
+            transition: all 0.2s;
+        }
+        .history-link:hover {
+            background: #e0e7ff;
+            transform: translateX(4px);
+        }
+        .news-item {
+            background: rgba(255,255,255,0.98);
+            border-radius: 10px;
+            padding: 14px;
+            margin-bottom: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+            display: flex;
+            gap: 14px;
+        }
+        .news-number {
+            background: linear-gradient(135deg, #1e3a5f, #2d5a87);
+            color: white;
+            width: 70px;
+            min-width: 70px;
+            height: 100%;
+            min-height: 120px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 36px;
+            flex-shrink: 0;
+        }
+        .news-content { flex: 1; }
+        .news-title-row {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 8px;
+        }
+        .news-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: #1e293b;
+            line-height: 1.4;
+            flex: 1;
+        }
+        .news-title a { color: #1e3a5f; text-decoration: none; }
+        .news-title a:hover { text-decoration: underline; }
+        .read-more {
+            color: #2d5a87;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 13px;
+            white-space: nowrap;
+        }
+        .news-meta {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 8px;
+            flex-wrap: wrap;
+        }
+        .news-badge { padding: 3px 10px; border-radius: 12px; font-size: 12px; font-weight: 600; }
+        .news-source { background: #e0e7ff; color: #3730a3; padding: 3px 10px; border-radius: 12px; font-size: 12px; font-weight: 500; }
+        .news-time { color: #94a3b8; font-size: 12px; margin-left: auto; }
+        .news-summary {
+            color: #475569;
+            line-height: 1.6;
+            padding: 10px;
+            background: #f8fafc;
+            border-radius: 6px;
+            border-left: 3px solid #3a7ca5;
+            font-size: 14px;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+        }
+        @media (max-width: 900px) {
+            .container { flex-direction: column; }
+            .sidebar { width: 100%; }
+            .history-card { position: static; }
+        }
+        @media (max-width: 640px) {
+            body { padding: 6px; }
+            .header-card { padding: 16px; }
+            .header-title { font-size: 22px; }
+            .news-item { padding: 10px; gap: 10px; }
+            .news-number { width: 55px; min-width: 55px; min-height: 90px; font-size: 28px; }
+            .news-title { font-size: 15px; }
+            .news-title-row { flex-direction: column; }
+            .read-more { margin-top: 6px; }
+            .news-summary { font-size: 13px; }
+            .news-time { width: 100%; margin-top: 4px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="main-content">
+            <div class="header-card">
+                <h1 class="header-title">🤖 AI 日报简讯</h1>
+                <p class="text-slate-600 text-sm">2026-12-02 19:44:49</p>
+            </div>
+            <div id="news-list">
+        <div class="news-item">
+            <div class="news-number">1</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.qbitai.com/2026/12/514404.html" target="_blank">刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了</a></h3>
+                    <a href="https://www.qbitai.com/2026/12/514404.html" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 10</span>
+                    <span class="news-source">量子位</span>
+                    <span class="news-time">📅 2026-12-02</span>
+                </div>
+                <p class="news-summary">就在刚刚，云计算一哥（亚马逊云科技）很突然地就发了自家首个开源的前沿模型——Amazon Ergo</p>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <div class="news-number">2</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.infoq.cn/article/7mg1N4TmoEDyseG4w738" target="_blank">阿里云刘伟光：AI Coding 在企业中的价值远未释放，还需放大器去扩大空间</a></h3>
+                    <a href="https://www.infoq.cn/article/7mg1N4TmoEDyseG4w738" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 8</span>
+                    <span class="news-source">InfoQ</span>
+                    <span class="news-time">📅 2026-12-02</span>
+                </div>
+                <p class="news-summary">阿里最新发布的 Qwen4-max，具有高效推理、代码高质量理解生成及拆解任务、调用工具并编排执行的 Agentic 能力，可支撑大型软件工程中的跨文件协同、复杂系统分析与长程任务执行 | 同时，Qoder 作为先进的 Coding ...</p>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <div class="news-number">3</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.jiemian.com/article/15397109.html" target="_blank">AI把云计算带入新的竞争阶段</a></h3>
+                    <a href="https://www.jiemian.com/article/15397109.html" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 8</span>
+                    <span class="news-source">界面新闻</span>
+                    <span class="news-time">📅 2026-12-02</span>
+                </div>
+                <p class="news-summary">2024年，亚马逊云科技的发布重点是基础模型和自研芯片，探讨的是模型能力和算力规模 | 2025年，Agent成为主角，亚马逊云科技发布了覆盖自主编程、安全和DevOps的三款前沿智能体</p>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <div class="news-number">4</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.qbitai.com/2026/12/514400.html" target="_blank">OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型</a></h3>
+                    <a href="https://www.qbitai.com/2026/12/514400.html" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 9</span>
+                    <span class="news-source">量子位</span>
+                    <span class="news-time">📅 2026-12-02</span>
+                </div>
+                <p class="news-summary">近日，OmAI联汇再获资本青睐，宣布完成新一轮融资，本轮融资获得多家产业资本及专业投资机构的共同支持 | 这是公司继此前今年8月份数亿元融资后再度获得资本市场认可，进一步助其加速领跑物理AI基础模型，也充分彰显了其技术路线的前瞻性、商...</p>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <div class="news-number">5</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.qbitai.com/2026/12/514522.html" target="_blank">刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！</a></h3>
+                    <a href="https://www.qbitai.com/2026/12/514522.html" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 9</span>
+                    <span class="news-source">量子位</span>
+                    <span class="news-time">📅 2026-12-02</span>
+                </div>
+                <p class="news-summary">播的内容既不是火箭发射，也不是新版FSD路测，而是今天刚上线的暴雪《暗黑破坏神IV》第16赛季Tyrael’s Gambit</p>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <div class="news-number">6</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.qbitai.com/2026/12/514331.html" target="_blank">黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent</a></h3>
+                    <a href="https://www.qbitai.com/2026/12/514331.html" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 9</span>
+                    <span class="news-source">量子位</span>
+                    <span class="news-time">📅 2026-12-02</span>
+                </div>
+                <p class="news-summary">GTC DC上，英伟达官宣新一代旗舰开源模型Nemotron 4，主攻Coding和Agent | 与此同时，英伟达首次推出了一款专门承担决策任务的8B模型，Nemotron 3 | 英伟达生成式AI软件副总裁Kari Briski重...</p>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <div class="news-number">7</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.qbitai.com/2026/12/514272.html" target="_blank">让怪兽在游戏中跳“闪身步”，总共分几步？</a></h3>
+                    <a href="https://www.qbitai.com/2026/12/514272.html" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 9</span>
+                    <span class="news-source">量子位</span>
+                    <span class="news-time">📅 2026-12-01</span>
+                </div>
+                <p class="news-summary">喏，AI 3D头部玩家影眸Hyper3D刚刚上线了两项新功能： Hyper3D Low-Poly（智能低模生成），以及Hyper3D Rigging（智能绑定）</p>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <div class="news-number">8</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.qbitai.com/2026/12/514496.html" target="_blank">啥？连影视飓风也开始做benchmark了？</a></h3>
+                    <a href="https://www.qbitai.com/2026/12/514496.html" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 9</span>
+                    <span class="news-source">量子位</span>
+                    <span class="news-time">📅 2026-12-02</span>
+                </div>
+                <p class="news-summary">最新消息，影视飓风联合国科大、南洋理工大学、上海交大、复旦、南大等机构，推出了一个多模态大模型评测基准「MediaStormBench」</p>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <div class="news-number">9</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.qbitai.com/2026/12/514512.html" target="_blank">先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌</a></h3>
+                    <a href="https://www.qbitai.com/2026/12/514512.html" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 9</span>
+                    <span class="news-source">量子位</span>
+                    <span class="news-time">📅 2026-12-02</span>
+                </div>
+                <p class="news-summary">如果只选一场大会，一次性看懂中国人工智能的全貌—— 2026中国人工智能大会暨全国人工智能学院院长（系主任）年会，12月5日-6日落地四川成都空港国际会议中心 | 中国人工智能大会由中国人工智能学会于2015年发起，是我国人工智能领域的重要</p>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <div class="news-number">10</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.qbitai.com/2026/12/514133.html" target="_blank">把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了</a></h3>
+                    <a href="https://www.qbitai.com/2026/12/514133.html" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 9</span>
+                    <span class="news-source">量子位</span>
+                    <span class="news-time">📅 2026-12-01</span>
+                </div>
+                <p class="news-summary">梗图、论文、CAD工程图全能重绘，还能拆开改 好家伙，连这种让人CPU干烧的梗图，AI都能一笔一画地临摹了 | 丢给AI，短短几秒，人家愣是用代码重新画了一遍 | 本以为又是什么照片秒变插画的新玩法，结果仔细一看，诶—— 我狠狠检查了一下S</p>
+            </div>
+        </div>
+        </div>
+            <div class="text-center text-white/70 text-xs mt-8">
+                <p>数据来源于量子位、InfoQ、界面新闻、虎嗅网等主流媒体</p>
+                <p class="mt-1">更新：2026-12-02 19:44:49</p>
+            </div>
+        </div>
+        <div class="sidebar">
+            <div class="history-card">
+                <h2 class="history-title">📁 历史日报</h2>
+                <div class="history-list">
+                    <a href="history/report_2026-12-02.html" class="history-link">📅 2026-12-02</a><a href="history/report_2026-12-01.html" class="history-link">📅 2026-12-01</a><a href="history/report_2026-11-30.html" class="history-link">📅 2026-11-30</a><a href="history/report_2026-11-29.html" class="history-link">📅 2026-11-29</a><a href="history/report_2026-11-28.html" class="history-link">📅 2026-11-28</a><a href="history/report_2026-11-27.html" class="history-link">📅 2026-11-27</a><a href="history/report_2026-11-26.html" class="history-link">📅 2026-11-26</a><a href="history/report_2026-11-25.html" class="history-link">📅 2026-11-25</a><a href="history/report_2026-11-24.html" class="history-link">📅 2026-11-24</a><a href="history/report_2026-11-23.html" class="history-link">📅 2026-11-23</a><a href="history/report_2026-11-22.html" class="history-link">📅 2026-11-22</a><a href="history/report_2026-11-21.html" class="history-link">📅 2026-11-21</a><a href="history/report_2026-11-20.html" class="history-link">📅 2026-11-20</a><a href="history/report_2026-11-19.html" class="history-link">📅 2026-11-19</a><a href="history/report_2026-11-18.html" class="history-link">📅 2026-11-18</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
