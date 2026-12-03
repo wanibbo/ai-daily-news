@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-03",
+  "update_time": "2026-12-03T23:19:23.946554",
+  "total_items": 10,
+  "top_items": [
+    {
+      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514404.html",
+      "publish_time": "2026-12-02",
+      "category": "AI 综合",
+      "summary": "就在刚刚，云计算一哥（亚马逊云科技）很突然地就发了自家首个开源的前沿模型——Amazon Ergo",
+      "importance_score": 10
+    },
+    {
+      "title": "企业 AI 的下一场硬仗，在数据层",
+      "source": "InfoQ",
+      "url": "https://www.infoq.cn/article/48uOux7Pw8YGiXpbBMMl",
+      "publish_time": "2026-12-03",
+      "category": "AI 技术",
+      "summary": "在计算机行业，处理企业数据大概是最考验耐心、毅力，甚至情商的工作之一 | 早在 2004 年，数据仓库领域的奠基者之一 Ralph Kimball 就指出，统一企业的数据定义和业务规则，必然面临组织与文化层面的阻力",
+      "importance_score": 8
+    },
+    {
+      "title": "事关人工智能、货币政策！央行行长潘功胜最新发声",
+      "source": "界面新闻",
+      "url": "https://www.jiemian.com/article/15403487.html",
+      "publish_time": "2026-12-03",
+      "category": "AI 产业",
+      "summary": "央行网站周四发布中国人民银行行长潘功胜在中国人民银行-国际货币基金组织关于“人工智能、货币政策和金融稳定”高级别会议上的致辞 | 进一步完善人工智能企业融资支持体系，提升融资对科技创新的支持强度和多元化水平",
+      "importance_score": 8
+    },
+    {
+      "title": "超40亿融资创纪录！OceanBase要破企业AI最难的「数据关」",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514561.html",
+      "publish_time": "2026-12-03",
+      "category": "AI 综合",
+      "summary": "OceanBase完成首轮融资，刷新国内数据库行业单轮融资纪录 | 这也是OceanBase首次正式对外披露融资信息 | 本轮融资分A1、A2两个轮次，投后总估值有望超过240亿元，由君联资本、鼎晖投资和深创投领投，汇聚了国内超过20...",
+      "importance_score": 9
+    },
+    {
+      "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514331.html",
+      "publish_time": "2026-12-02",
+      "category": "AI 综合",
+      "summary": "GTC DC上，英伟达官宣新一代旗舰开源模型Nemotron 4，主攻Coding和Agent | 与此同时，英伟达首次推出了一款专门承担决策任务的8B模型，Nemotron 3 | 英伟达生成式AI软件副总裁Kari Briski重...",
+      "importance_score": 9
+    },
+    {
+      "title": "小鹏用世界模型搭建了一座虚拟城市：有时空记忆",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514773.html",
+      "publish_time": "2026-12-03",
+      "category": "AI 综合",
+      "summary": "2026 AI最大烫门——非物理AI和世界模型莫属 | 从年初一路热到年末，Waymo用它模拟逆行险情，英伟达拿它为机器人生成训练数据……世界模型的花活越整越多，落点也愈发具体 | 临近年底，一家从造车起步的公司，反而呢，把世界模型做到了多",
+      "importance_score": 9
+    },
+    {
+      "title": "顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514845.html",
+      "publish_time": "2026-12-03",
+      "category": "AI 综合",
+      "summary": "听雨 发自 凹非寺 量子位|公众号QbitAI 连世界顶级黑客George Hotz（geohot），都低头认输了 | 这位曾破解初代iPhone、创立自动驾驶公司comma | ai和深度学习框架tinygrad的技术狂人—— 刚刚在个人",
+      "importance_score": 9
+    },
+    {
+      "title": "登顶全国人气榜第一！盘一盘亦庄 OPC 超级派现场六大高光时刻",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514618.html",
+      "publish_time": "2026-12-03",
+      "category": "AI 综合",
+      "summary": "北京亦庄OPC超级派暨iCAN2026全国总决赛圆满收官 11月28日至29日，北京亦创国际会展中心直接变身大型“AI创造力现场”，北京亦庄OPC超级派暨iCAN2026全国总决赛圆满收官 | 如果说过去的AI大会，大多是台上PPT轮番轰炸",
+      "importance_score": 9
+    },
+    {
+      "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514860.html",
+      "publish_time": "2026-12-03",
+      "category": "AI 综合",
+      "summary": "不必等到期刊审稿完成，研究者已经可以下载代码，按仓库说明复跑验证",
+      "importance_score": 9
+    },
+    {
+      "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514545.html",
+      "publish_time": "2026-12-03",
+      "category": "AI 综合",
+      "summary": "随着模型训练全面进入“大Benchmark时代”，大模型数据供应链的底层逻辑正在被改写 | 在大洋彼岸，靠连接各学科博士、程序员与执业专家，为头部模型厂商生产高阶训练与评测数据的Mercor，今年11月以200亿美元估值完成新一轮融资，一年",
+      "importance_score": 9
+    }
+  ]
+}
