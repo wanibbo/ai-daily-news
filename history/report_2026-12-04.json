@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-04",
+  "update_time": "2026-12-04T12:33:27.736196",
+  "total_items": 10,
+  "top_items": [
+    {
+      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514404.html",
+      "publish_time": "2026-12-02",
+      "category": "AI 综合",
+      "summary": "就在刚刚，云计算一哥（亚马逊云科技）很突然地就发了自家首个开源的前沿模型——Amazon Ergo",
+      "importance_score": 10
+    },
+    {
+      "title": "AI 产品上线后，第一批用户从哪里来？",
+      "source": "InfoQ",
+      "url": "https://www.infoq.cn/article/WEkGQwA9cG6yDsah7AIC",
+      "publish_time": "2026-12-01",
+      "category": "AI 技术",
+      "summary": "产品已经上线，发过推文，演示视频也有人看，但真正来咨询、愿意试用的人有多少",
+      "importance_score": 8
+    },
+    {
+      "title": "现在，量子安全和AI也要彼此“纠缠”了。",
+      "source": "界面新闻",
+      "url": "https://www.jiemian.com/article/15409798.html",
+      "publish_time": "2026-12-04",
+      "category": "AI 产业",
+      "summary": "消息发布后，加密货币市场遭遇抛售，美股及中国A股的量子科技与网络安全板块则连续大幅上涨 | 尽管触发本轮警报的是AI在数学与密码学上的突破，但全球监管机构和科技巨头开出的升级方案指向“后量子密码（PQC）”标准",
+      "importance_score": 8
+    },
+    {
+      "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515018.html",
+      "publish_time": "2026-12-04",
+      "category": "AI 综合",
+      "summary": "不仅原有的模型直连服务全部恢复，OpenAI甚至把前几天刚发布的看家旗舰GPT-6",
+      "importance_score": 9
+    },
+    {
+      "title": "超40亿融资创纪录！OceanBase要破企业AI最难的「数据关」",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514561.html",
+      "publish_time": "2026-12-03",
+      "category": "AI 综合",
+      "summary": "OceanBase完成首轮融资，刷新国内数据库行业单轮融资纪录 | 这也是OceanBase首次正式对外披露融资信息 | 本轮融资分A1、A2两个轮次，投后总估值有望超过240亿元，由君联资本、鼎晖投资和深创投领投，汇聚了国内超过20...",
+      "importance_score": 9
+    },
+    {
+      "title": "坏了，现在连OpenAI也融不到钱了。。。",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515022.html",
+      "publish_time": "2026-12-04",
+      "category": "AI 综合",
+      "summary": "因为，就连OpenAI现在也开始融不到钱了…… 据《金融时报》最新消息，即便将融资目标从300亿美元下调至200亿美元，目标估值从1 | 25万亿美元，OpenAI仍未能完成新一轮融资，不得不延长投资者的认购期限 | 要知道，今年3月...",
+      "importance_score": 9
+    },
+    {
+      "title": "小鹏用世界模型搭建了一座虚拟城市：有时空记忆",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514773.html",
+      "publish_time": "2026-12-03",
+      "category": "AI 综合",
+      "summary": "2026 AI最大烫门——非物理AI和世界模型莫属 | 从年初一路热到年末，Waymo用它模拟逆行险情，英伟达拿它为机器人生成训练数据……世界模型的花活越整越多，落点也愈发具体 | 临近年底，一家从造车起步的公司，反而呢，把世界模型做到了多",
+      "importance_score": 9
+    },
+    {
+      "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514978.html",
+      "publish_time": "2026-12-04",
+      "category": "AI 综合",
+      "summary": "听雨 发自 凹非寺 量子位|公众号QbitAI 不是那种藏在独立对话框里、问一句答一句的聊天机器人，而是能直接融入整个团队、和大家并肩协同干活的全新形态 | 有自己的专属工牌、部门和直属上级，能进企业通讯录，权限可按需配置 | 群里被@直接",
+      "importance_score": 9
+    },
+    {
+      "title": "25位导师集结！港科大（广州）全奖博士招生中，含AI多个前沿方向",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515055.html",
+      "publish_time": "2026-12-04",
+      "category": "AI 综合",
+      "summary": "2026/27春季及2027/28秋季入学博士名额 柏舸 助理教授：AI for Science、量子纠错、量子信息、量子机器学习 陈晋泰 助理教授：表格数据学习、AI for Science 褚晓文 教授：AI for Science、因",
+      "importance_score": 9
+    },
+    {
+      "title": "撕碎算力封锁！深度实测MiniMax M4：3T开源旗舰硬刚硅谷",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515034.html",
+      "publish_time": "2026-12-04",
+      "category": "AI 综合",
+      "summary": "Design Arena和Agent Arena，开源第一 | 性价比也是开源第一，斩杀线的镰刀这次放在了SOTA脖子上",
+      "importance_score": 9
+    }
+  ]
+}
