@@ -1,6 +1,6 @@
 {
-  "update_time": "2026-12-04T12:33:27.735576",
-  "total_items": 24,
+  "update_time": "2026-12-05T05:42:10.201310",
+  "total_items": 25,
   "top_items": [
     {
       "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
@@ -12,30 +12,30 @@
       "importance_score": 10
     },
     {
-      "title": "AI 产品上线后，第一批用户从哪里来？",
+      "title": "Quick BI 数据分析智能体的可靠工程实践",
       "source": "InfoQ",
-      "url": "https://www.infoq.cn/article/WEkGQwA9cG6yDsah7AIC",
-      "publish_time": "2026-12-01",
+      "url": "https://www.infoq.cn/article/aQa7Yav6GZICg5KhihtW",
+      "publish_time": "2026-12-02",
       "category": "AI 技术",
-      "summary": "产品已经上线，发过推文，演示视频也有人看，但真正来咨询、愿意试用的人有多少",
+      "summary": "他结合近半年来 Quick BI AI 版的工程实践，系统阐述了数据分析 Agent 在企业生产环境中实现“理解业务、守住权限、结果可验证可追溯”的完整方法论",
       "importance_score": 8
     },
     {
       "title": "现在，量子安全和AI也要彼此“纠缠”了。",
       "source": "界面新闻",
       "url": "https://www.jiemian.com/article/15409798.html",
-      "publish_time": "2026-12-04",
+      "publish_time": "2026-12-05",
       "category": "AI 产业",
       "summary": "消息发布后，加密货币市场遭遇抛售，美股及中国A股的量子科技与网络安全板块则连续大幅上涨 | 尽管触发本轮警报的是AI在数学与密码学上的突破，但全球监管机构和科技巨头开出的升级方案指向“后量子密码（PQC）”标准",
       "importance_score": 8
     },
     {
-      "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+      "title": "Claude之父：黄仁勋是个贪婪的人",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/515018.html",
-      "publish_time": "2026-12-04",
+      "url": "https://www.qbitai.com/2026/12/515393.html",
+      "publish_time": "2026-12-05",
       "category": "AI 综合",
-      "summary": "不仅原有的模型直连服务全部恢复，OpenAI甚至把前几天刚发布的看家旗舰GPT-6",
+      "summary": "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic | 之前就签过请愿书、力挺老黄回归的马斯克说，「错误已经纠正」",
       "importance_score": 9
     },
     {
@@ -48,12 +48,12 @@
       "importance_score": 9
     },
     {
-      "title": "坏了，现在连OpenAI也融不到钱了。。。",
+      "title": "最新研究：失眠怕不是缺维D了",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/515022.html",
-      "publish_time": "2026-12-04",
+      "url": "https://www.qbitai.com/2026/12/515422.html",
+      "publish_time": "2026-12-05",
       "category": "AI 综合",
-      "summary": "因为，就连OpenAI现在也开始融不到钱了…… 据《金融时报》最新消息，即便将融资目标从300亿美元下调至200亿美元，目标估值从1 | 25万亿美元，OpenAI仍未能完成新一轮融资，不得不延长投资者的认购期限 | 要知道，今年3月...",
+      "summary": "想睡个好觉，原来咱还得关心下维D补的够不够 | 全球顶尖的公共卫生学院、约翰斯·霍普金斯大学布隆伯格公共卫生学院最新公布的一项研究发现： 体内维生素D水平越高的人，通常睡得越久；而且就算半夜醒了，也能更快重新入睡 | 相反，那些缺乏维D的人",
       "importance_score": 9
     },
     {
@@ -66,30 +66,30 @@
       "importance_score": 9
     },
     {
-      "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+      "title": "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/514978.html",
-      "publish_time": "2026-12-04",
+      "url": "https://www.qbitai.com/2026/12/515097.html",
+      "publish_time": "2026-12-05",
       "category": "AI 综合",
-      "summary": "听雨 发自 凹非寺 量子位|公众号QbitAI 不是那种藏在独立对话框里、问一句答一句的聊天机器人，而是能直接融入整个团队、和大家并肩协同干活的全新形态 | 有自己的专属工牌、部门和直属上级，能进企业通讯录，权限可按需配置 | 群里被@直接",
+      "summary": "同一块英伟达板子，开源手搓反杀官方TensorRT | 炸裂，就在英伟达身处全球科技舆论风暴最中心的节骨眼上—— 老黄最值钱的护城河CUDA，在Github上被开源了…… 更准确说，是英伟达、高通、博通三家的GPU，都被一次性被开源，...",
       "importance_score": 9
     },
     {
-      "title": "25位导师集结！港科大（广州）全奖博士招生中，含AI多个前沿方向",
+      "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/515055.html",
-      "publish_time": "2026-12-04",
+      "url": "https://www.qbitai.com/2026/12/515122.html",
+      "publish_time": "2026-12-05",
       "category": "AI 综合",
-      "summary": "2026/27春季及2027/28秋季入学博士名额 柏舸 助理教授：AI for Science、量子纠错、量子信息、量子机器学习 陈晋泰 助理教授：表格数据学习、AI for Science 褚晓文 教授：AI for Science、因",
+      "summary": "现在的人形机器人，不仅不是未来的最终形态，甚至最好的宿命就是「进火炉」 | 这话可不是外行说的，已经有具身智能第一梯队的明星玩家这么做了",
       "importance_score": 9
     },
     {
-      "title": "撕碎算力封锁！深度实测MiniMax M4：3T开源旗舰硬刚硅谷",
+      "title": "克雷数学研究所：糟了，当初也妹说这100万难题大奖必须发给人啊",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/515034.html",
-      "publish_time": "2026-12-04",
+      "url": "https://www.qbitai.com/2026/12/515109.html",
+      "publish_time": "2026-12-05",
       "category": "AI 综合",
-      "summary": "Design Arena和Agent Arena，开源第一 | 性价比也是开源第一，斩杀线的镰刀这次放在了SOTA脖子上",
+      "summary": "说好的千禧年大奖100万美元，如今黎曼猜想被Claude证明了，钱该发吗 | 对于这个问题，所长Martin Bridson在最新的访谈节目上表示研究所需要先确认问题是否真正解决，再讨论成果归属",
       "importance_score": 9
     }
   ]

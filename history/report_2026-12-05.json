@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-05",
+  "update_time": "2026-12-05T05:42:10.201741",
+  "total_items": 10,
+  "top_items": [
+    {
+      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514404.html",
+      "publish_time": "2026-12-02",
+      "category": "AI 综合",
+      "summary": "就在刚刚，云计算一哥（亚马逊云科技）很突然地就发了自家首个开源的前沿模型——Amazon Ergo",
+      "importance_score": 10
+    },
+    {
+      "title": "Quick BI 数据分析智能体的可靠工程实践",
+      "source": "InfoQ",
+      "url": "https://www.infoq.cn/article/aQa7Yav6GZICg5KhihtW",
+      "publish_time": "2026-12-02",
+      "category": "AI 技术",
+      "summary": "他结合近半年来 Quick BI AI 版的工程实践，系统阐述了数据分析 Agent 在企业生产环境中实现“理解业务、守住权限、结果可验证可追溯”的完整方法论",
+      "importance_score": 8
+    },
+    {
+      "title": "现在，量子安全和AI也要彼此“纠缠”了。",
+      "source": "界面新闻",
+      "url": "https://www.jiemian.com/article/15409798.html",
+      "publish_time": "2026-12-05",
+      "category": "AI 产业",
+      "summary": "消息发布后，加密货币市场遭遇抛售，美股及中国A股的量子科技与网络安全板块则连续大幅上涨 | 尽管触发本轮警报的是AI在数学与密码学上的突破，但全球监管机构和科技巨头开出的升级方案指向“后量子密码（PQC）”标准",
+      "importance_score": 8
+    },
+    {
+      "title": "Claude之父：黄仁勋是个贪婪的人",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515393.html",
+      "publish_time": "2026-12-05",
+      "category": "AI 综合",
+      "summary": "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic | 之前就签过请愿书、力挺老黄回归的马斯克说，「错误已经纠正」",
+      "importance_score": 9
+    },
+    {
+      "title": "超40亿融资创纪录！OceanBase要破企业AI最难的「数据关」",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514561.html",
+      "publish_time": "2026-12-03",
+      "category": "AI 综合",
+      "summary": "OceanBase完成首轮融资，刷新国内数据库行业单轮融资纪录 | 这也是OceanBase首次正式对外披露融资信息 | 本轮融资分A1、A2两个轮次，投后总估值有望超过240亿元，由君联资本、鼎晖投资和深创投领投，汇聚了国内超过20...",
+      "importance_score": 9
+    },
+    {
+      "title": "最新研究：失眠怕不是缺维D了",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515422.html",
+      "publish_time": "2026-12-05",
+      "category": "AI 综合",
+      "summary": "想睡个好觉，原来咱还得关心下维D补的够不够 | 全球顶尖的公共卫生学院、约翰斯·霍普金斯大学布隆伯格公共卫生学院最新公布的一项研究发现： 体内维生素D水平越高的人，通常睡得越久；而且就算半夜醒了，也能更快重新入睡 | 相反，那些缺乏维D的人",
+      "importance_score": 9
+    },
+    {
+      "title": "小鹏用世界模型搭建了一座虚拟城市：有时空记忆",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514773.html",
+      "publish_time": "2026-12-03",
+      "category": "AI 综合",
+      "summary": "2026 AI最大烫门——非物理AI和世界模型莫属 | 从年初一路热到年末，Waymo用它模拟逆行险情，英伟达拿它为机器人生成训练数据……世界模型的花活越整越多，落点也愈发具体 | 临近年底，一家从造车起步的公司，反而呢，把世界模型做到了多",
+      "importance_score": 9
+    },
+    {
+      "title": "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515097.html",
+      "publish_time": "2026-12-05",
+      "category": "AI 综合",
+      "summary": "同一块英伟达板子，开源手搓反杀官方TensorRT | 炸裂，就在英伟达身处全球科技舆论风暴最中心的节骨眼上—— 老黄最值钱的护城河CUDA，在Github上被开源了…… 更准确说，是英伟达、高通、博通三家的GPU，都被一次性被开源，...",
+      "importance_score": 9
+    },
+    {
+      "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515122.html",
+      "publish_time": "2026-12-05",
+      "category": "AI 综合",
+      "summary": "现在的人形机器人，不仅不是未来的最终形态，甚至最好的宿命就是「进火炉」 | 这话可不是外行说的，已经有具身智能第一梯队的明星玩家这么做了",
+      "importance_score": 9
+    },
+    {
+      "title": "克雷数学研究所：糟了，当初也妹说这100万难题大奖必须发给人啊",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515109.html",
+      "publish_time": "2026-12-05",
+      "category": "AI 综合",
+      "summary": "说好的千禧年大奖100万美元，如今黎曼猜想被Claude证明了，钱该发吗 | 对于这个问题，所长Martin Bridson在最新的访谈节目上表示研究所需要先确认问题是否真正解决，再讨论成果归属",
+      "importance_score": 9
+    }
+  ]
+}
