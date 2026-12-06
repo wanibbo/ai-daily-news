@@ -1,15 +1,15 @@
 {
-  "update_time": "2026-12-05T05:42:10.201310",
-  "total_items": 25,
+  "update_time": "2026-12-06T05:25:36.566384",
+  "total_items": 26,
   "top_items": [
     {
-      "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+      "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/514404.html",
-      "publish_time": "2026-12-02",
+      "url": "https://www.qbitai.com/2026/12/515585.html",
+      "publish_time": "2026-12-06",
       "category": "AI 综合",
-      "summary": "就在刚刚，云计算一哥（亚马逊云科技）很突然地就发了自家首个开源的前沿模型——Amazon Ergo",
-      "importance_score": 10
+      "summary": "程浅 发自 凹非寺量子位 | 公众号QbitAI 有变化的是穿搭：皮衣换成了夹克 | 12月3日黄仁勋出席直播的听证会后，英伟达股价大跌7",
+      "importance_score": 9
     },
     {
       "title": "Quick BI 数据分析智能体的可靠工程实践",
@@ -24,19 +24,10 @@
       "title": "现在，量子安全和AI也要彼此“纠缠”了。",
       "source": "界面新闻",
       "url": "https://www.jiemian.com/article/15409798.html",
-      "publish_time": "2026-12-05",
+      "publish_time": "2026-12-06",
       "category": "AI 产业",
       "summary": "消息发布后，加密货币市场遭遇抛售，美股及中国A股的量子科技与网络安全板块则连续大幅上涨 | 尽管触发本轮警报的是AI在数学与密码学上的突破，但全球监管机构和科技巨头开出的升级方案指向“后量子密码（PQC）”标准",
       "importance_score": 8
-    },
-    {
-      "title": "Claude之父：黄仁勋是个贪婪的人",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/515393.html",
-      "publish_time": "2026-12-05",
-      "category": "AI 综合",
-      "summary": "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic | 之前就签过请愿书、力挺老黄回归的马斯克说，「错误已经纠正」",
-      "importance_score": 9
     },
     {
       "title": "超40亿融资创纪录！OceanBase要破企业AI最难的「数据关」",
@@ -45,15 +36,6 @@
       "publish_time": "2026-12-03",
       "category": "AI 综合",
       "summary": "OceanBase完成首轮融资，刷新国内数据库行业单轮融资纪录 | 这也是OceanBase首次正式对外披露融资信息 | 本轮融资分A1、A2两个轮次，投后总估值有望超过240亿元，由君联资本、鼎晖投资和深创投领投，汇聚了国内超过20...",
-      "importance_score": 9
-    },
-    {
-      "title": "最新研究：失眠怕不是缺维D了",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/515422.html",
-      "publish_time": "2026-12-05",
-      "category": "AI 综合",
-      "summary": "想睡个好觉，原来咱还得关心下维D补的够不够 | 全球顶尖的公共卫生学院、约翰斯·霍普金斯大学布隆伯格公共卫生学院最新公布的一项研究发现： 体内维生素D水平越高的人，通常睡得越久；而且就算半夜醒了，也能更快重新入睡 | 相反，那些缺乏维D的人",
       "importance_score": 9
     },
     {
@@ -66,30 +48,48 @@
       "importance_score": 9
     },
     {
-      "title": "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
+      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/515097.html",
+      "url": "https://www.qbitai.com/2026/12/515539.html",
       "publish_time": "2026-12-05",
       "category": "AI 综合",
-      "summary": "同一块英伟达板子，开源手搓反杀官方TensorRT | 炸裂，就在英伟达身处全球科技舆论风暴最中心的节骨眼上—— 老黄最值钱的护城河CUDA，在Github上被开源了…… 更准确说，是英伟达、高通、博通三家的GPU，都被一次性被开源，...",
+      "summary": "从2022年的早期模型，到最新旗舰，甚至连尚未对外发布的内部模型，预训练损失曲线都被一口气晒了出来",
       "importance_score": 9
     },
     {
-      "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
+      "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/515122.html",
+      "url": "https://www.qbitai.com/2026/12/515458.html",
       "publish_time": "2026-12-05",
       "category": "AI 综合",
-      "summary": "现在的人形机器人，不仅不是未来的最终形态，甚至最好的宿命就是「进火炉」 | 这话可不是外行说的，已经有具身智能第一梯队的明星玩家这么做了",
+      "summary": "5B，了解一下~ 达到IMO、CMO双奥数金牌水平，原来15B大小就可以 | 例如CMO（全国中学生数学奥林匹克竞赛），就得到了官方盖章认可： 据了解，这个AI和人类选手一样，每天有4",
       "importance_score": 9
     },
     {
-      "title": "克雷数学研究所：糟了，当初也妹说这100万难题大奖必须发给人啊",
+      "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/515109.html",
+      "url": "https://www.qbitai.com/2026/12/515519.html",
       "publish_time": "2026-12-05",
       "category": "AI 综合",
-      "summary": "说好的千禧年大奖100万美元，如今黎曼猜想被Claude证明了，钱该发吗 | 对于这个问题，所长Martin Bridson在最新的访谈节目上表示研究所需要先确认问题是否真正解决，再讨论成果归属",
+      "summary": "AI圈吭哧吭哧研究多Agent，谁曾想网友一铲子下去，挖出了中国研究人员25年前的论文 | 自主行动、任务拆解、学习与记忆、多Agent协作…… 现在AI圈天天挂在嘴边的课题，当年就已经研究上了",
+      "importance_score": 9
+    },
+    {
+      "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514978.html",
+      "publish_time": "2026-12-04",
+      "category": "AI 综合",
+      "summary": "听雨 发自 凹非寺 量子位|公众号QbitAI 不是那种藏在独立对话框里、问一句答一句的聊天机器人，而是能直接融入整个团队、和大家并肩协同干活的全新形态 | 有自己的专属工牌、部门和直属上级，能进企业通讯录，权限可按需配置 | 群里被@直接",
+      "importance_score": 9
+    },
+    {
+      "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515599.html",
+      "publish_time": "2026-12-06",
+      "category": "AI 综合",
+      "summary": "取而代之的是只给大模型约200词的运行说明、一个可自设超时的bash工具、一份模型可自行编辑的本地记忆文件，外加每轮一行实时显示开销的资源仪表盘 | 目前，该项目已在GitHub开源（采用MIT协议）并正式上线PyPI，感兴趣的朋友可...",
       "importance_score": 9
     }
   ]
