@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-07",
+  "update_time": "2026-12-07T05:47:57.699663",
+  "total_items": 10,
+  "top_items": [
+    {
+      "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515585.html",
+      "publish_time": "2026-12-06",
+      "category": "AI 综合",
+      "summary": "程浅 发自 凹非寺量子位 | 公众号QbitAI 有变化的是穿搭：皮衣换成了夹克 | 12月3日黄仁勋出席直播的听证会后，英伟达股价大跌7",
+      "importance_score": 9
+    },
+    {
+      "title": "电商广告模型的生成式演进与后训练实践｜AICon北京",
+      "source": "InfoQ",
+      "url": "https://www.infoq.cn/article/KbBK5m4pi2umEDcbMzOm",
+      "publish_time": "2026-12-05",
+      "category": "AI 技术",
+      "summary": "AI 正在从回答问题的辅助工具，走向能够理解目标、调用系统并完成任务的工作承担者 | 当 Agent 真正进入企业流程，挑战不再只是「如何把 AI 做出来」，而是哪些工作可以交给 AI、如何验收结果，以及怎样管理它的权限、成本与风险 | 1",
+      "importance_score": 8
+    },
+    {
+      "title": "现在，量子安全和AI也要彼此“纠缠”了。",
+      "source": "界面新闻",
+      "url": "https://www.jiemian.com/article/15409798.html",
+      "publish_time": "2026-12-07",
+      "category": "AI 产业",
+      "summary": "消息发布后，加密货币市场遭遇抛售，美股及中国A股的量子科技与网络安全板块则连续大幅上涨 | 尽管触发本轮警报的是AI在数学与密码学上的突破，但全球监管机构和科技巨头开出的升级方案指向“后量子密码（PQC）”标准",
+      "importance_score": 8
+    },
+    {
+      "title": "小鹏用世界模型搭建了一座虚拟城市：有时空记忆",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514773.html",
+      "publish_time": "2026-12-03",
+      "category": "AI 综合",
+      "summary": "2026 AI最大烫门——非物理AI和世界模型莫属 | 从年初一路热到年末，Waymo用它模拟逆行险情，英伟达拿它为机器人生成训练数据……世界模型的花活越整越多，落点也愈发具体 | 临近年底，一家从造车起步的公司，反而呢，把世界模型做到了多",
+      "importance_score": 9
+    },
+    {
+      "title": "用不完的Token别浪费！现在可以拿去攻克世纪数学难题了",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515631.html",
+      "publish_time": "2026-12-07",
+      "category": "AI 综合",
+      "summary": "就在开播前，这群Agent已经把OpenAI发布后就停更的64万行机器证明改小了一截；还在多道没有标准答案的开放数学题上，跑出了追平乃至超过公开纪录的结果",
+      "importance_score": 9
+    },
+    {
+      "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515458.html",
+      "publish_time": "2026-12-05",
+      "category": "AI 综合",
+      "summary": "5B，了解一下~ 达到IMO、CMO双奥数金牌水平，原来15B大小就可以 | 例如CMO（全国中学生数学奥林匹克竞赛），就得到了官方盖章认可： 据了解，这个AI和人类选手一样，每天有4",
+      "importance_score": 9
+    },
+    {
+      "title": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515669.html",
+      "publish_time": "2026-12-07",
+      "category": "AI 综合",
+      "summary": "正当大家把它简单当成「又一个DeepSeek」，以为这只是一次大模型训练成本的突破时……",
+      "importance_score": 9
+    },
+    {
+      "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/514978.html",
+      "publish_time": "2026-12-04",
+      "category": "AI 综合",
+      "summary": "听雨 发自 凹非寺 量子位|公众号QbitAI 不是那种藏在独立对话框里、问一句答一句的聊天机器人，而是能直接融入整个团队、和大家并肩协同干活的全新形态 | 有自己的专属工牌、部门和直属上级，能进企业通讯录，权限可按需配置 | 群里被@直接",
+      "importance_score": 9
+    },
+    {
+      "title": "从looped到回环：脸谱心智发布回环模型基准LoopBench",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515661.html",
+      "publish_time": "2026-12-07",
+      "category": "AI 综合",
+      "summary": "12月6日，脸谱心智（FaceMind）正式发布面向回环模型的公开基准LoopBench（回环基准），同步提出一套中文术语与型号命名规范",
+      "importance_score": 9
+    },
+    {
+      "title": "从 1.8 亿台设备验证的开源底座，看新一代 AI 硬件创意如何落地",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515608.html",
+      "publish_time": "2026-12-07",
+      "category": "AI 综合",
+      "summary": "同时搭建开源社区、B 站、文档站等学习渠道，开设底层驱动、AI Coding 实战直播课程，依托开发者社群持续技术答疑 | 评审团由高校学者、生态产业专家、小米技术专家共 12 人组成，围绕技术难度、创新性、项目完整度、AI 能力实现...",
+      "importance_score": 9
+    }
+  ]
+}
