@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-08",
+  "update_time": "2026-12-08T09:28:49.039454",
+  "total_items": 10,
+  "top_items": [
+    {
+      "title": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515917.html",
+      "publish_time": "2026-12-08",
+      "category": "AI 综合",
+      "summary": "泪奔啊……你告诉我阿里两大头部视频模型团队居然强强合体了 | 没错，说的就是HappyHorse和Wan～ 两支团队合并后的首份答卷，刚刚在LibTV联合首发，模型的名字起得也相当有宿命感： HappyWan",
+      "importance_score": 9
+    },
+    {
+      "title": "从评测到生产：快手广告私信智能客服的质量治理实践｜AICon北京",
+      "source": "InfoQ",
+      "url": "https://www.infoq.cn/article/6ycU80R9lfFbdBBjsAkH",
+      "publish_time": "2026-12-08",
+      "category": "AI 技术",
+      "summary": "AI 正在从回答问题的辅助工具，走向能够理解目标、调用系统并完成任务的工作承担者 | 当 Agent 真正进入企业流程，挑战不再只是「如何把 AI 做出来」，而是哪些工作可以交给 AI、如何验收结果，以及怎样管理它的权限、成本与风险 | 1",
+      "importance_score": 8
+    },
+    {
+      "title": "A股收评：三大指数均涨超1%，全市场超百股涨停，物理AI、航天系、有色·钨等概念走强",
+      "source": "界面新闻",
+      "url": "https://www.jiemian.com/article/15422002.html",
+      "publish_time": "2026-12-08",
+      "category": "AI 产业",
+      "summary": "12月8日，A股三大指数集体上涨，截至收盘，上证指数涨1",
+      "importance_score": 8
+    },
+    {
+      "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515936.html",
+      "publish_time": "2026-12-08",
+      "category": "AI 综合",
+      "summary": "如果要真正意义上实现安全、可靠、绿色、高效的运行，需要具备懂得算力中心“算力-电力-散热”协同背后的物理特性 | 要实现理解并运用这一特性，使用传统的物理仿真动辄以小时计，跟不上GPU负载剧烈波动的节奏；纯数据驱动的 AI 模型，既需...",
+      "importance_score": 9
+    },
+    {
+      "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515753.html",
+      "publish_time": "2026-12-07",
+      "category": "AI 综合",
+      "summary": "那个纯用8192张昇腾训出来的285B大模型，正式发布了 | 根据此前SuperCLUE发布的成绩，它在代码和智能体场景中，都挤进了前三名： 而这一次，Xing4 | 1-Preview在中国电信生态大会上迎来了正式发布",
+      "importance_score": 9
+    },
+    {
+      "title": "离谱！奥特曼的个人Agent开始主动刷新数学世界纪录了…",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515687.html",
+      "publish_time": "2026-12-07",
+      "category": "AI 综合",
+      "summary": "自从今年9月底OpenAI推出Dot以来，Echols一直对这种全天候Agent不太感冒",
+      "importance_score": 9
+    },
+    {
+      "title": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515669.html",
+      "publish_time": "2026-12-07",
+      "category": "AI 综合",
+      "summary": "正当大家把它简单当成「又一个DeepSeek」，以为这只是一次大模型训练成本的突破时……",
+      "importance_score": 9
+    },
+    {
+      "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515954.html",
+      "publish_time": "2026-12-08",
+      "category": "AI 综合",
+      "summary": "听雨 发自 凹非寺 量子位|公众号QbitAI 2026年只剩最后不到一个月了，本以为新模型都发得差不多了… 就在这两天，OpenAI与Anthropic的新一代王牌模型几乎在同一时间点被曝出灰度路由 | 先是有眼尖的网友发现，OpenAI",
+      "importance_score": 9
+    },
+    {
+      "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515891.html",
+      "publish_time": "2026-12-08",
+      "category": "AI 综合",
+      "summary": "一个中国模型，把来自微软、谷歌和斯坦福一水儿的医学影像模型，全部甩在了身后 | 就在这周，哈佛医学院发起的国际医学影像AI评测榜单ReXrank更新了排名，科大讯飞旗下讯飞医疗科技研发的医学影像大模型XONE，在胸部X光影像所见生成任务的四",
+      "importance_score": 9
+    },
+    {
+      "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515980.html",
+      "publish_time": "2026-12-08",
+      "category": "AI 综合",
+      "summary": "12月2日，Amazon、Anthropic、Apple、Google、Microsoft、OpenAI等多家科技巨头发布联合声明，呼吁各类组织尽快完成向后量子密码（PQC）的迁移，加速现有密码体系升级 | 声明的措辞很克制，但释放的信号却",
+      "importance_score": 9
+    }
+  ]
+}
