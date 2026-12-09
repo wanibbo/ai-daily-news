@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-09",
+  "update_time": "2026-12-09T09:07:37.706173",
+  "total_items": 10,
+  "top_items": [
+    {
+      "title": "倒计时1天！明天一起MEET2027！",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515992.html",
+      "publish_time": "2026-12-08",
+      "category": "AI 综合",
+      "summary": "家人们，明天量子位MEET2027智能未来大会喊你来参会啦 | 记好时间和地点，与1500+科技从业者一起共话AI新篇 大会时间：2026年12月9日（周三）08:30签到 / 09:15正式开场 现在观众报名通道还可以报名 | 期待明天与",
+      "importance_score": 9
+    },
+    {
+      "title": "AI 写代码越来越快，真正的交付到底卡在哪里？| 直播回顾",
+      "source": "InfoQ",
+      "url": "https://www.infoq.cn/article/tuGDftFkQW34dzqhZhYF",
+      "publish_time": "2026-12-07",
+      "category": "AI 技术",
+      "summary": "一个需求，过去需要 2 到 3 个人天，现在用 AI 只要 2 到 3 小时就能写完代码；但端到端算下来，整体交付效率只提升了约 5% | 这是荣耀 IT 技术架构师王炜在「AICon 北京」会前直播中分享的一组内部实践数据 | 单点编码变",
+      "importance_score": 8
+    },
+    {
+      "title": "AI短剧之外，长片能否撑起AI内容新生态？",
+      "source": "界面新闻",
+      "url": "https://www.jiemian.com/article/15423893.html",
+      "publish_time": "2026-12-09",
+      "category": "AI 产业",
+      "summary": "AI动画长片《疍家风云》近日在腾讯视频、爱奇艺、优酷和哔哩哔哩同步上线",
+      "importance_score": 8
+    },
+    {
+      "title": "千问创作上线HappyWan，首次生成限时免费",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516091.html",
+      "publish_time": "2026-12-09",
+      "category": "AI 综合",
+      "summary": "千问创作首发上线阿里新一代视频生成大模型HappyWan 12月8日，千问创作首发上线阿里新一代视频生成大模型HappyWan，视频创作能力再度升级",
+      "importance_score": 9
+    },
+    {
+      "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516032.html",
+      "publish_time": "2026-12-08",
+      "category": "AI 综合",
+      "summary": "这款今年9月刚发布的输入法，内置了有道自家的语音识别和语言模型，支持移动端和PC端，数据不上云，并且终身免费使用",
+      "importance_score": 9
+    },
+    {
+      "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515891.html",
+      "publish_time": "2026-12-08",
+      "category": "AI 综合",
+      "summary": "一个中国模型，把来自微软、谷歌和斯坦福一水儿的医学影像模型，全部甩在了身后 | 就在这周，哈佛医学院发起的国际医学影像AI评测榜单ReXrank更新了排名，科大讯飞旗下讯飞医疗科技研发的医学影像大模型XONE，在胸部X光影像所见生成任务的四",
+      "importance_score": 9
+    },
+    {
+      "title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516116.html",
+      "publish_time": "2026-12-09",
+      "category": "AI 综合",
+      "summary": "SkyAudio 将声音理解、生成与编辑连接到具体创作流程中 12月9日，昆仑万维正式发布全球首个全音频场景理解、生成、编辑一体化模型SkyAudio | SkyAudio 试图把这件事拉回到一句话：哪一句要改、哪个声音该出现、哪些内...",
+      "importance_score": 9
+    },
+    {
+      "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515980.html",
+      "publish_time": "2026-12-08",
+      "category": "AI 综合",
+      "summary": "12月2日，Amazon、Anthropic、Apple、Google、Microsoft、OpenAI等多家科技巨头发布联合声明，呼吁各类组织尽快完成向后量子密码（PQC）的迁移，加速现有密码体系升级 | 声明的措辞很克制，但释放的信号却",
+      "importance_score": 9
+    },
+    {
+      "title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516144.html",
+      "publish_time": "2026-12-09",
+      "category": "AI 综合",
+      "summary": "而在前十排名中，不久前刚刚发布的MiniMax M4成为唯一一款上榜的国产大模型 | 据中国信通院介绍，今年以来，工信部等八部门联合印发《“人工智能+制造”专项行动实施意见》，明确提出“支持建设大模型评测基准体系，打造权威榜单，定期发...",
+      "importance_score": 9
+    },
+    {
+      "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516096.html",
+      "publish_time": "2026-12-09",
+      "category": "AI 综合",
+      "summary": "年初，开源智能体OpenClaw火遍全球，很多人第一次把操作电脑、整理文件等任务直接交给了AI",
+      "importance_score": 9
+    }
+  ]
+}
