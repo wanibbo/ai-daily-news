@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-10",
+  "update_time": "2026-12-10T12:35:18.434848",
+  "total_items": 10,
+  "top_items": [
+    {
+      "title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516403.html",
+      "publish_time": "2026-12-10",
+      "category": "AI 综合",
+      "summary": "而且，这次降薪还附带了两个条件：未来一段时间内不拿现金奖金，也暂时拿不到新的股票奖励 | 更值得玩味是，就在老黄薪酬大幅缩水的同时，英伟达给其他几位高管发出了总计8000万美元的股票奖励 | 一边是CEO年薪只剩1美元，一边是核心高管拿下千",
+      "importance_score": 9
+    },
+    {
+      "title": "AI Infra 的下一场效率革命：从极致优化到自我进化",
+      "source": "InfoQ",
+      "url": "https://www.infoq.cn/article/SiVVAXNS3e0tKu0zD0rY",
+      "publish_time": "2026-12-10",
+      "category": "AI 技术",
+      "summary": "一个 AI Agent，连续工作 40 个小时，最终把 GPU 算子的性能提升至原来的 1",
+      "importance_score": 8
+    },
+    {
+      "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516410.html",
+      "publish_time": "2026-12-10",
+      "category": "AI 综合",
+      "summary": "组委会 发自 凹非寺 量子位|公众号QbitAI 一句话生成鹈鹕自行车，已经很难让人惊讶了 | Agent正迅速深入千行百业的业务深水区——开发者把整个代码仓库交给AI，机器人被带进工厂，大模型甚至已经开始参与科学研究，协助攻破像「黎曼猜想",
+      "importance_score": 9
+    },
+    {
+      "title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516032.html",
+      "publish_time": "2026-12-08",
+      "category": "AI 综合",
+      "summary": "这款今年9月刚发布的输入法，内置了有道自家的语音识别和语言模型，支持移动端和PC端，数据不上云，并且终身免费使用",
+      "importance_score": 9
+    },
+    {
+      "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/515891.html",
+      "publish_time": "2026-12-08",
+      "category": "AI 综合",
+      "summary": "一个中国模型，把来自微软、谷歌和斯坦福一水儿的医学影像模型，全部甩在了身后 | 就在这周，哈佛医学院发起的国际医学影像AI评测榜单ReXrank更新了排名，科大讯飞旗下讯飞医疗科技研发的医学影像大模型XONE，在胸部X光影像所见生成任务的四",
+      "importance_score": 9
+    },
+    {
+      "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516330.html",
+      "publish_time": "2026-12-10",
+      "category": "AI 综合",
+      "summary": "12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」在北京 798艺术区成功举办 12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」（GEEKPARK Innovation Festival，以下简",
+      "importance_score": 9
+    },
+    {
+      "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516326.html",
+      "publish_time": "2026-12-10",
+      "category": "AI 综合",
+      "summary": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组 继于12月8日发布 VLX-Decide 具身决策模型，补齐 VLX 端侧流式多模态矩阵从“感知、定位”到“决策、行动”的完整闭环后，Om AI 联汇于今日正式推出",
+      "importance_score": 9
+    },
+    {
+      "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516096.html",
+      "publish_time": "2026-12-09",
+      "category": "AI 综合",
+      "summary": "年初，开源智能体OpenClaw火遍全球，很多人第一次把操作电脑、整理文件等任务直接交给了AI",
+      "importance_score": 9
+    },
+    {
+      "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516051.html",
+      "publish_time": "2026-12-08",
+      "category": "AI 综合",
+      "summary": "6Tb/s以太网交换机端口，在首个规模出货季度便突破100万——当前最顶尖的超高速以太网，几乎没有经历漫长爬坡期，刚一量产便被市场迅速消化",
+      "importance_score": 9
+    },
+    {
+      "title": "GPT-6.2 Astra再次暴击具身模型：16项任务成功率较GPT-6 Astra翻倍",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/511779.html",
+      "publish_time": "2026-11-21",
+      "category": "AI 综合",
+      "summary": "衡宇 发自 凹非寺量子位 | 公众号 QbitAI GPT-6 | 2 Astra又给具身智能上强度了，狠狠来了一计天马流星拳 | 机器人基础设施公司XDOF的最新实测中，GPT-6",
+      "importance_score": 9
+    }
+  ]
+}
