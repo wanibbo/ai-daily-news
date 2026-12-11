@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-11",
+  "update_time": "2026-12-11T13:16:25.357678",
+  "total_items": 10,
+  "top_items": [
+    {
+      "title": "刚刚，OpenAI被曝解散了数学团队",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516523.html",
+      "publish_time": "2026-12-11",
+      "category": "AI 综合",
+      "summary": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼 | henry 发自 凹非寺量子位 | 公众号 QbitAI 据X博主@nihilunbounded最新爆料： OpenAI已经解散数学团队，成员被通知「去做对模型更有用的事」（go ma",
+      "importance_score": 9
+    },
+    {
+      "title": "AI Infra 的下一场效率革命：从极致优化到自我进化",
+      "source": "InfoQ",
+      "url": "https://www.infoq.cn/article/SiVVAXNS3e0tKu0zD0rY",
+      "publish_time": "2026-12-10",
+      "category": "AI 技术",
+      "summary": "一个 AI Agent，连续工作 40 个小时，最终把 GPU 算子的性能提升至原来的 1",
+      "importance_score": 8
+    },
+    {
+      "title": "开源社区骂开了！****“开源模型下载要实名登记”",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516434.html",
+      "publish_time": "2026-12-11",
+      "category": "AI 综合",
+      "summary": "Hugging Face的联合创始人兼CEO Clément Delangue也第一时间公开呼吁大家为开源AI发声",
+      "importance_score": 9
+    },
+    {
+      "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516558.html",
+      "publish_time": "2026-12-11",
+      "category": "AI 综合",
+      "summary": "出于安全考量，MiniMax决定采取“分级发布”策略",
+      "importance_score": 9
+    },
+    {
+      "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516554.html",
+      "publish_time": "2026-12-11",
+      "category": "AI 综合",
+      "summary": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》 近日，网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》，复盘这一年AI从对话问答工具走向严肃工作场景的关键变化 | 他指出，编程、",
+      "importance_score": 9
+    },
+    {
+      "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516549.html",
+      "publish_time": "2026-12-11",
+      "category": "AI 综合",
+      "summary": "此次项目围绕「数据集—模型—应用—整机—验证」构建完整技术体系，推动数据、模型、应用与终端硬件贯通，实现从技术研发到整机集成验证的全链路建设 | 在无问芯穹看来，端侧智能要真正实现规模化应用，需要重点解决三个问题：如何在有限的终端算力...",
+      "importance_score": 9
+    },
+    {
+      "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516096.html",
+      "publish_time": "2026-12-09",
+      "category": "AI 综合",
+      "summary": "年初，开源智能体OpenClaw火遍全球，很多人第一次把操作电脑、整理文件等任务直接交给了AI",
+      "importance_score": 9
+    },
+    {
+      "title": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516501.html",
+      "publish_time": "2026-12-11",
+      "category": "AI 综合",
+      "summary": "此次亮相GITEX，超聚变将这一判断带到全球产业交流现场，面向中东、非洲和欧亚市场，进一步展示企业面向智能体时代的进化方向与落地路径",
+      "importance_score": 9
+    },
+    {
+      "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516051.html",
+      "publish_time": "2026-12-08",
+      "category": "AI 综合",
+      "summary": "6Tb/s以太网交换机端口，在首个规模出货季度便突破100万——当前最顶尖的超高速以太网，几乎没有经历漫长爬坡期，刚一量产便被市场迅速消化",
+      "importance_score": 9
+    },
+    {
+      "title": "GPT-6.2 Astra再次暴击具身模型：16项任务成功率较GPT-6 Astra翻倍",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/11/511779.html",
+      "publish_time": "2026-11-21",
+      "category": "AI 综合",
+      "summary": "衡宇 发自 凹非寺量子位 | 公众号 QbitAI GPT-6 | 2 Astra又给具身智能上强度了，狠狠来了一计天马流星拳 | 机器人基础设施公司XDOF的最新实测中，GPT-6",
+      "importance_score": 9
+    }
+  ]
+}
