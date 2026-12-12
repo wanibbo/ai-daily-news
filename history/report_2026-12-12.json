@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-12",
+  "update_time": "2026-12-12T13:22:39.718976",
+  "total_items": 10,
+  "top_items": [
+    {
+      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516705.html",
+      "publish_time": "2026-12-12",
+      "category": "AI 综合",
+      "summary": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米” 允中 发自 凹非寺量子位 | 公众号QbitAI 过去两年，AI基础设施的叙事主线只有一句话：把Token做便宜 | 据国家数据局数据，2024到2026年，中国日均To",
+      "importance_score": 9
+    },
+    {
+      "title": "我看着没问题：评判 AI 输出，需要你自身具备知识基础",
+      "source": "InfoQ",
+      "url": "https://www.infoq.cn/article/H5K2ZsqZHIyT2mKm2E8C",
+      "publish_time": "2026-12-12",
+      "category": "AI 技术",
+      "summary": "Oakley 常说：“AI 可以展示答案，但只有我自己能判断对不对",
+      "importance_score": 8
+    },
+    {
+      "title": "刚刚，OpenAI被曝解散了数学团队",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516523.html",
+      "publish_time": "2026-12-11",
+      "category": "AI 综合",
+      "summary": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼 | henry 发自 凹非寺量子位 | 公众号 QbitAI 据X博主@nihilunbounded最新爆料： OpenAI已经解散数学团队，成员被通知「去做对模型更有用的事」（go ma",
+      "importance_score": 9
+    },
+    {
+      "title": "Qwen-SVG离大谱，连声音都能Coding了",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516721.html",
+      "publish_time": "2026-12-12",
+      "category": "AI 综合",
+      "summary": "我以为口头说说Coding生万物，没想到你们这帮人居然玩儿真的…… 全新技术Qwen-SVG，以纯代码表征实现视觉、语言与音频的统一生成",
+      "importance_score": 9
+    },
+    {
+      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516677.html",
+      "publish_time": "2026-12-12",
+      "category": "AI 综合",
+      "summary": "梦瑶 发自 凹非寺量子位 | 公众号QbitAI 如果要给今年的AI圈评一个年度热门定语，咱Personal高低得有个提名",
+      "importance_score": 9
+    },
+    {
+      "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516554.html",
+      "publish_time": "2026-12-11",
+      "category": "AI 综合",
+      "summary": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》 近日，网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》，复盘这一年AI从对话问答工具走向严肃工作场景的关键变化 | 他指出，编程、",
+      "importance_score": 9
+    },
+    {
+      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516571.html",
+      "publish_time": "2026-12-11",
+      "category": "AI 综合",
+      "summary": "而这背后的AI，便是商汤正式开源的实时交互数字人生成模型——SenseNova Realita，与之同步上线的还有实时视频交互SenseNova Realita API",
+      "importance_score": 9
+    },
+    {
+      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516713.html",
+      "publish_time": "2026-12-12",
+      "category": "AI 综合",
+      "summary": "AI正接连在数学、密码学等领域长期悬而未决的难题上取得突破",
+      "importance_score": 9
+    },
+    {
+      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516661.html",
+      "publish_time": "2026-12-11",
+      "category": "AI 综合",
+      "summary": "就在今天，眼瞅着OpenAI和Anthropic谣传已久的新旗舰双双开鸽，谷歌也是直接大胆放心开更，一口气端出来三样新东西： 两款语音模型Gemini Transcribe 1和Gemini Transcribe Live 1（分别负责录音",
+      "importance_score": 9
+    },
+    {
+      "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516549.html",
+      "publish_time": "2026-12-11",
+      "category": "AI 综合",
+      "summary": "此次项目围绕「数据集—模型—应用—整机—验证」构建完整技术体系，推动数据、模型、应用与终端硬件贯通，实现从技术研发到整机集成验证的全链路建设 | 在无问芯穹看来，端侧智能要真正实现规模化应用，需要重点解决三个问题：如何在有限的终端算力...",
+      "importance_score": 9
+    }
+  ]
+}

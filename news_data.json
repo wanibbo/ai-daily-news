@@ -1,7 +1,25 @@
 {
-  "update_time": "2026-12-11T13:16:25.357039",
+  "update_time": "2026-12-12T13:22:39.718520",
   "total_items": 24,
   "top_items": [
+    {
+      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516705.html",
+      "publish_time": "2026-12-12",
+      "category": "AI 综合",
+      "summary": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米” 允中 发自 凹非寺量子位 | 公众号QbitAI 过去两年，AI基础设施的叙事主线只有一句话：把Token做便宜 | 据国家数据局数据，2024到2026年，中国日均To",
+      "importance_score": 9
+    },
+    {
+      "title": "我看着没问题：评判 AI 输出，需要你自身具备知识基础",
+      "source": "InfoQ",
+      "url": "https://www.infoq.cn/article/H5K2ZsqZHIyT2mKm2E8C",
+      "publish_time": "2026-12-12",
+      "category": "AI 技术",
+      "summary": "Oakley 常说：“AI 可以展示答案，但只有我自己能判断对不对",
+      "importance_score": 8
+    },
     {
       "title": "刚刚，OpenAI被曝解散了数学团队",
       "source": "量子位",
@@ -12,30 +30,21 @@
       "importance_score": 9
     },
     {
-      "title": "AI Infra 的下一场效率革命：从极致优化到自我进化",
-      "source": "InfoQ",
-      "url": "https://www.infoq.cn/article/SiVVAXNS3e0tKu0zD0rY",
-      "publish_time": "2026-12-10",
-      "category": "AI 技术",
-      "summary": "一个 AI Agent，连续工作 40 个小时，最终把 GPU 算子的性能提升至原来的 1",
-      "importance_score": 8
-    },
-    {
-      "title": "开源社区骂开了！****“开源模型下载要实名登记”",
+      "title": "Qwen-SVG离大谱，连声音都能Coding了",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516434.html",
-      "publish_time": "2026-12-11",
+      "url": "https://www.qbitai.com/2026/12/516721.html",
+      "publish_time": "2026-12-12",
       "category": "AI 综合",
-      "summary": "Hugging Face的联合创始人兼CEO Clément Delangue也第一时间公开呼吁大家为开源AI发声",
+      "summary": "我以为口头说说Coding生万物，没想到你们这帮人居然玩儿真的…… 全新技术Qwen-SVG，以纯代码表征实现视觉、语言与音频的统一生成",
       "importance_score": 9
     },
     {
-      "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
+      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516558.html",
-      "publish_time": "2026-12-11",
+      "url": "https://www.qbitai.com/2026/12/516677.html",
+      "publish_time": "2026-12-12",
       "category": "AI 综合",
-      "summary": "出于安全考量，MiniMax决定采取“分级发布”策略",
+      "summary": "梦瑶 发自 凹非寺量子位 | 公众号QbitAI 如果要给今年的AI圈评一个年度热门定语，咱Personal高低得有个提名",
       "importance_score": 9
     },
     {
@@ -48,48 +57,39 @@
       "importance_score": 9
     },
     {
+      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516571.html",
+      "publish_time": "2026-12-11",
+      "category": "AI 综合",
+      "summary": "而这背后的AI，便是商汤正式开源的实时交互数字人生成模型——SenseNova Realita，与之同步上线的还有实时视频交互SenseNova Realita API",
+      "importance_score": 9
+    },
+    {
+      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516713.html",
+      "publish_time": "2026-12-12",
+      "category": "AI 综合",
+      "summary": "AI正接连在数学、密码学等领域长期悬而未决的难题上取得突破",
+      "importance_score": 9
+    },
+    {
+      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516661.html",
+      "publish_time": "2026-12-11",
+      "category": "AI 综合",
+      "summary": "就在今天，眼瞅着OpenAI和Anthropic谣传已久的新旗舰双双开鸽，谷歌也是直接大胆放心开更，一口气端出来三样新东西： 两款语音模型Gemini Transcribe 1和Gemini Transcribe Live 1（分别负责录音",
+      "importance_score": 9
+    },
+    {
       "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
       "source": "量子位",
       "url": "https://www.qbitai.com/2026/12/516549.html",
       "publish_time": "2026-12-11",
       "category": "AI 综合",
       "summary": "此次项目围绕「数据集—模型—应用—整机—验证」构建完整技术体系，推动数据、模型、应用与终端硬件贯通，实现从技术研发到整机集成验证的全链路建设 | 在无问芯穹看来，端侧智能要真正实现规模化应用，需要重点解决三个问题：如何在有限的终端算力...",
-      "importance_score": 9
-    },
-    {
-      "title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516096.html",
-      "publish_time": "2026-12-09",
-      "category": "AI 综合",
-      "summary": "年初，开源智能体OpenClaw火遍全球，很多人第一次把操作电脑、整理文件等任务直接交给了AI",
-      "importance_score": 9
-    },
-    {
-      "title": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516501.html",
-      "publish_time": "2026-12-11",
-      "category": "AI 综合",
-      "summary": "此次亮相GITEX，超聚变将这一判断带到全球产业交流现场，面向中东、非洲和欧亚市场，进一步展示企业面向智能体时代的进化方向与落地路径",
-      "importance_score": 9
-    },
-    {
-      "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516051.html",
-      "publish_time": "2026-12-08",
-      "category": "AI 综合",
-      "summary": "6Tb/s以太网交换机端口，在首个规模出货季度便突破100万——当前最顶尖的超高速以太网，几乎没有经历漫长爬坡期，刚一量产便被市场迅速消化",
-      "importance_score": 9
-    },
-    {
-      "title": "GPT-6.2 Astra再次暴击具身模型：16项任务成功率较GPT-6 Astra翻倍",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/511779.html",
-      "publish_time": "2026-11-21",
-      "category": "AI 综合",
-      "summary": "衡宇 发自 凹非寺量子位 | 公众号 QbitAI GPT-6 | 2 Astra又给具身智能上强度了，狠狠来了一计天马流星拳 | 机器人基础设施公司XDOF的最新实测中，GPT-6",
       "importance_score": 9
     }
   ]
