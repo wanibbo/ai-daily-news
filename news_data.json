@@ -1,32 +1,41 @@
 {
-  "update_time": "2026-12-13T11:17:17.896063",
+  "update_time": "2026-12-14T12:00:18.170184",
   "total_items": 24,
   "top_items": [
     {
-      "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+      "title": "百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516705.html",
-      "publish_time": "2026-12-12",
+      "url": "https://www.qbitai.com/2026/12/517193.html",
+      "publish_time": "2026-12-14",
       "category": "AI 综合",
-      "summary": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米” 允中 发自 凹非寺量子位 | 公众号QbitAI 过去两年，AI基础设施的叙事主线只有一句话：把Token做便宜 | 据国家数据局数据，2024到2026年，中国日均To",
+      "summary": "2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资 2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资，股东方包括华控基金、康君资本、零一创投、凯泰资本、齐济投资",
       "importance_score": 9
     },
     {
-      "title": "机密计算赋能智能体可信的技术探索与实践｜AICon北京",
+      "title": "不抽帧、不上云，如何让多模态大模型实时看懂视频？",
       "source": "InfoQ",
-      "url": "https://www.infoq.cn/article/ZES8LizghMsKKrd3RfF0",
-      "publish_time": "2026-12-13",
+      "url": "https://www.infoq.cn/article/WSolFmmYpsRoNhxjjFqw",
+      "publish_time": "2026-12-14",
       "category": "AI 技术",
-      "summary": "AI 正在从回答问题的辅助工具，走向能够理解目标、调用系统并完成任务的工作承担者 | 当 Agent 真正进入企业流程，挑战不再只是「如何把 AI 做出来」，而是哪些工作可以交给 AI、如何验收结果，以及怎样管理它的权限、成本与风险 | 1",
+      "summary": "近日，格灵深瞳宣布与 LLaVA-OneVision 开源项目研究团队 LMMs-Lab 联合发布面向端侧的多模态大模型 LLaVA-OneVision-2 | 在格灵深瞳发布公开的一段 NBA 勇士对阵火箭比赛回放视频演示中，团队给...",
       "importance_score": 8
     },
     {
-      "title": "OpenAI证明π与e代数独立，只用21页",
+      "title": "【深度】考试周临近，AI手表卖爆了，曾被学生带入考场未被发现",
+      "source": "界面新闻",
+      "url": "https://www.jiemian.com/article/15432635.html",
+      "publish_time": "2026-12-14",
+      "category": "AI 产业",
+      "summary": "个别商品图还展示使用场景：使用者将表盘对准摊开的试卷，表带侧边伸出一个可以转动的小摄像头，以此拍照搜题",
+      "importance_score": 8
+    },
+    {
+      "title": "2万+大学生涌入CANN开源社区搞开发",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516837.html",
-      "publish_time": "2026-12-13",
+      "url": "https://www.qbitai.com/2026/12/517230.html",
+      "publish_time": "2026-12-14",
       "category": "AI 综合",
-      "summary": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音 | 梦晨 发自 凹非寺量子位 | 公众号 QbitAI 圆周率π与自然常数e，终于被证明是代数独立的（Algebraically Independent） | 人类数学",
+      "summary": "国内一个底层AI软件开源社区，正在以惊人的速度聚拢开发者 | 截至12月1日，开源一年多的昇腾CANN，已经汇聚超过2 | 5万名开发者，其中85%以上为非华为贡献者，有效贡献代码超过4672万行，开源仓下载量超过9678万次，社区活...",
       "importance_score": 9
     },
     {
@@ -48,12 +57,12 @@
       "importance_score": 9
     },
     {
-      "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+      "title": "蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516677.html",
-      "publish_time": "2026-12-12",
+      "url": "https://www.qbitai.com/2026/12/517194.html",
+      "publish_time": "2026-12-14",
       "category": "AI 综合",
-      "summary": "梦瑶 发自 凹非寺量子位 | 公众号QbitAI 如果要给今年的AI圈评一个年度热门定语，咱Personal高低得有个提名",
+      "summary": "大模型竞逐的焦点，正从刷榜做题加速转向真实世界的高风险场景交付 | 在医疗健康领域，海外各类主流榜单依然围绕极度刁钻的医学考题或医疗编码等商业变现环节打转 | 但面对国内三线以下城市患者以及不擅长阅读长篇文字的老年人，纸面上的高分依旧无法直",
       "importance_score": 9
     },
     {
@@ -66,30 +75,21 @@
       "importance_score": 9
     },
     {
-      "title": "昆仑万维方汉：中国短剧正在成为全球第四大视听形态 | MEET2027",
+      "title": "全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516815.html",
-      "publish_time": "2026-12-13",
+      "url": "https://www.qbitai.com/2026/12/517161.html",
+      "publish_time": "2026-12-14",
       "category": "AI 综合",
-      "summary": "从卖商品、卖制造，到卖故事，中国出海正在进入3 | 而这一次，内容生产迎来了一个前所未有的变量： 在昆仑万维董事长兼CEO方汉看来，短视频已经完成了对全球用户注意力的重塑，AI则进一步解决了内容供给的问题",
+      "summary": "12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统 | 12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色...",
       "importance_score": 9
     },
     {
-      "title": "GPT-6.2 Astra再次暴击具身模型：16项任务成功率较GPT-6 Astra翻倍",
+      "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/11/511779.html",
-      "publish_time": "2026-11-21",
+      "url": "https://www.qbitai.com/2026/12/517224.html",
+      "publish_time": "2026-12-14",
       "category": "AI 综合",
-      "summary": "衡宇 发自 凹非寺量子位 | 公众号 QbitAI GPT-6 | 2 Astra又给具身智能上强度了，狠狠来了一计天马流星拳 | 机器人基础设施公司XDOF的最新实测中，GPT-6",
-      "importance_score": 9
-    },
-    {
-      "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516849.html",
-      "publish_time": "2026-12-13",
-      "category": "AI 综合",
-      "summary": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移 | 组委会 发自 凹非寺量子位 | 公众号QbitAI 大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移 | 随着多模态模型与Agent应用进入高频并发阶段，推理侧对Token吞吐量",
+      "summary": "赛事于10月24日启动以来，已吸引近7000名创作者参与，累计投稿量突破1",
       "importance_score": 9
     }
   ]

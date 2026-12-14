@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-14",
+  "update_time": "2026-12-14T12:00:18.170784",
+  "total_items": 10,
+  "top_items": [
+    {
+      "title": "百曜科技半年内完成四轮融资，启动“登月计划”攻克虚拟细胞三座大山",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517193.html",
+      "publish_time": "2026-12-14",
+      "category": "AI 综合",
+      "summary": "2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资 2026 年 12 月 14 日，百曜科技宣布完成连续两轮融资，股东方包括华控基金、康君资本、零一创投、凯泰资本、齐济投资",
+      "importance_score": 9
+    },
+    {
+      "title": "不抽帧、不上云，如何让多模态大模型实时看懂视频？",
+      "source": "InfoQ",
+      "url": "https://www.infoq.cn/article/WSolFmmYpsRoNhxjjFqw",
+      "publish_time": "2026-12-14",
+      "category": "AI 技术",
+      "summary": "近日，格灵深瞳宣布与 LLaVA-OneVision 开源项目研究团队 LMMs-Lab 联合发布面向端侧的多模态大模型 LLaVA-OneVision-2 | 在格灵深瞳发布公开的一段 NBA 勇士对阵火箭比赛回放视频演示中，团队给...",
+      "importance_score": 8
+    },
+    {
+      "title": "【深度】考试周临近，AI手表卖爆了，曾被学生带入考场未被发现",
+      "source": "界面新闻",
+      "url": "https://www.jiemian.com/article/15432635.html",
+      "publish_time": "2026-12-14",
+      "category": "AI 产业",
+      "summary": "个别商品图还展示使用场景：使用者将表盘对准摊开的试卷，表带侧边伸出一个可以转动的小摄像头，以此拍照搜题",
+      "importance_score": 8
+    },
+    {
+      "title": "2万+大学生涌入CANN开源社区搞开发",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517230.html",
+      "publish_time": "2026-12-14",
+      "category": "AI 综合",
+      "summary": "国内一个底层AI软件开源社区，正在以惊人的速度聚拢开发者 | 截至12月1日，开源一年多的昇腾CANN，已经汇聚超过2 | 5万名开发者，其中85%以上为非华为贡献者，有效贡献代码超过4672万行，开源仓下载量超过9678万次，社区活...",
+      "importance_score": 9
+    },
+    {
+      "title": "Qwen-SVG离大谱，连声音都能Coding了",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516721.html",
+      "publish_time": "2026-12-12",
+      "category": "AI 综合",
+      "summary": "我以为口头说说Coding生万物，没想到你们这帮人居然玩儿真的…… 全新技术Qwen-SVG，以纯代码表征实现视觉、语言与音频的统一生成",
+      "importance_score": 9
+    },
+    {
+      "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516751.html",
+      "publish_time": "2026-12-13",
+      "category": "AI 综合",
+      "summary": "人类苦苦研究了167年的黎曼猜想，被AI一题多解了…… OpenAI也带着自己的证明杀过来了，走的还是一条不同的证明路线 | 祭出了一套AI自己发展出来的新数学理论，从研究矩阵乘法的计算复杂度，一路干到了黎曼猜想 | 145页论文、近20万",
+      "importance_score": 9
+    },
+    {
+      "title": "蚂蚁顾进杰：医疗模型的真正考场不在榜单｜MEET2027",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517194.html",
+      "publish_time": "2026-12-14",
+      "category": "AI 综合",
+      "summary": "大模型竞逐的焦点，正从刷榜做题加速转向真实世界的高风险场景交付 | 在医疗健康领域，海外各类主流榜单依然围绕极度刁钻的医学考题或医疗编码等商业变现环节打转 | 但面对国内三线以下城市患者以及不擅长阅读长篇文字的老年人，纸面上的高分依旧无法直",
+      "importance_score": 9
+    },
+    {
+      "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516713.html",
+      "publish_time": "2026-12-12",
+      "category": "AI 综合",
+      "summary": "AI正接连在数学、密码学等领域长期悬而未决的难题上取得突破",
+      "importance_score": 9
+    },
+    {
+      "title": "全球最小量产全彩光引擎仅 0.15 cm³，雷鸟创新发布第四代彩色光学系统",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517161.html",
+      "publish_time": "2026-12-14",
+      "category": "AI 综合",
+      "summary": "12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色光学系统 | 12 月 11 日，全球领先的消费级 AR 品牌雷鸟创新举办「雷鸟 iO 系列技术发布会」，正式发布第四代彩色...",
+      "importance_score": 9
+    },
+    {
+      "title": "00后占比过半，近九成参赛者是新面孔，B站AI创造公开赛第二赛季涌现年轻创造力",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517224.html",
+      "publish_time": "2026-12-14",
+      "category": "AI 综合",
+      "summary": "赛事于10月24日启动以来，已吸引近7000名创作者参与，累计投稿量突破1",
+      "importance_score": 9
+    }
+  ]
+}
