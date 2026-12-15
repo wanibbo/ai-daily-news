@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-15",
+  "update_time": "2026-12-15T17:58:16.749181",
+  "total_items": 10,
+  "top_items": [
+    {
+      "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517377.html",
+      "publish_time": "2026-12-15",
+      "category": "AI 综合",
+      "summary": "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1 | 12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1",
+      "importance_score": 9
+    },
+    {
+      "title": "AI 开始挑战密码学，互联网迎来一场大规模加密迁移",
+      "source": "InfoQ",
+      "url": "https://www.infoq.cn/article/kavbB2tdUUft7sVdJcKF",
+      "publish_time": "2026-12-15",
+      "category": "AI 技术",
+      "summary": "12 月 2 日，美国国家安全局（NSA）发布紧急建议，敦促国家安全系统的所有者、运营商和供应商立即启动向后量子密码学（Post-Quantum Cryptography，PQC）的迁移",
+      "importance_score": 8
+    },
+    {
+      "title": "新一代全国产超节点发布，提升我国算力供给能力",
+      "source": "界面新闻",
+      "url": "https://www.jiemian.com/article/15449765.html",
+      "publish_time": "2026-12-15",
+      "category": "AI 产业",
+      "summary": "国家先进计算产业创新中心消息，新一代全国产超节点今天（12月15日）发布，将促进我国高端算力供给能力进一步提升，为算力网建设提供技术支撑",
+      "importance_score": 8
+    },
+    {
+      "title": "国产超节点，“旗舰”来了！",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517388.html",
+      "publish_time": "2026-12-15",
+      "category": "AI 综合",
+      "summary": "就在几天前，OpenAI发布新一代旗舰模型GPT-6 | 大模型又一次突破能力边界，也给AI Infra行业抛出了一道新题",
+      "importance_score": 9
+    },
+    {
+      "title": "2万+大学生涌入CANN开源社区搞开发",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517230.html",
+      "publish_time": "2026-12-14",
+      "category": "AI 综合",
+      "summary": "国内一个底层AI软件开源社区，正在以惊人的速度聚拢开发者 | 截至12月1日，开源一年多的昇腾CANN，已经汇聚超过2 | 5万名开发者，其中85%以上为非华为贡献者，有效贡献代码超过4672万行，开源仓下载量超过9678万次，社区活...",
+      "importance_score": 9
+    },
+    {
+      "title": "Qwen-SVG离大谱，连声音都能Coding了",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516721.html",
+      "publish_time": "2026-12-12",
+      "category": "AI 综合",
+      "summary": "我以为口头说说Coding生万物，没想到你们这帮人居然玩儿真的…… 全新技术Qwen-SVG，以纯代码表征实现视觉、语言与音频的统一生成",
+      "importance_score": 9
+    },
+    {
+      "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516751.html",
+      "publish_time": "2026-12-13",
+      "category": "AI 综合",
+      "summary": "人类苦苦研究了167年的黎曼猜想，被AI一题多解了…… OpenAI也带着自己的证明杀过来了，走的还是一条不同的证明路线 | 祭出了一套AI自己发展出来的新数学理论，从研究矩阵乘法的计算复杂度，一路干到了黎曼猜想 | 145页论文、近20万",
+      "importance_score": 9
+    },
+    {
+      "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517350.html",
+      "publish_time": "2026-12-15",
+      "category": "AI 综合",
+      "summary": "但重要前提是：Real2Sim2Real的Gap必须突破 | △影溯发布国内个全链路开源Real2Sim2Real系统 影溯科技（InSpatio）发布了一套Real2Sim2Real全链路系统，听说是国内首家全链路开源的",
+      "importance_score": 9
+    },
+    {
+      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517454.html",
+      "publish_time": "2026-12-15",
+      "category": "AI 综合",
+      "summary": "3 Astra发布没几天，我们也看到了这么一个作品",
+      "importance_score": 9
+    },
+    {
+      "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517395.html",
+      "publish_time": "2026-12-15",
+      "category": "AI 综合",
+      "summary": "世界模型不必二选一，群核开始批量生产机器人训练教材 | 上个月，伯克利拿下CoRL 2026最佳论文的SuperMimic，将人形机器人的训练算力需求降低了约1000倍，也把具身智能圈对仿真训练的关注推到了一个前所未有的高度",
+      "importance_score": 9
+    }
+  ]
+}
