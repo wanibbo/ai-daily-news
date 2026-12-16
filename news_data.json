@@ -1,42 +1,24 @@
 {
-  "update_time": "2026-12-15T17:58:16.748672",
-  "total_items": 25,
+  "update_time": "2026-12-16T10:50:02.033831",
+  "total_items": 23,
   "top_items": [
     {
-      "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
+      "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517377.html",
-      "publish_time": "2026-12-15",
+      "url": "https://www.qbitai.com/2026/12/517527.html",
+      "publish_time": "2026-12-16",
       "category": "AI 综合",
-      "summary": "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1 | 12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1",
+      "summary": "华为云与上海任意门科技有限公司（简称“任意门”）、上海元汐星频通信科技有限公司（简称“元汐”）联合发布多场景交互AI硬件解决方案，该方案落地的首款AI硬件“元力星星”在发布会上亮相",
       "importance_score": 9
     },
     {
-      "title": "AI 开始挑战密码学，互联网迎来一场大规模加密迁移",
+      "title": "阿里云服务域专家解题力如何通过Personal Agent放大｜AICon北京",
       "source": "InfoQ",
-      "url": "https://www.infoq.cn/article/kavbB2tdUUft7sVdJcKF",
-      "publish_time": "2026-12-15",
+      "url": "https://www.infoq.cn/article/2km9lEg9CQYADjjtV5l1",
+      "publish_time": "2026-12-16",
       "category": "AI 技术",
-      "summary": "12 月 2 日，美国国家安全局（NSA）发布紧急建议，敦促国家安全系统的所有者、运营商和供应商立即启动向后量子密码学（Post-Quantum Cryptography，PQC）的迁移",
+      "summary": "AI 正在从回答问题的辅助工具，走向能够理解目标、调用系统并完成任务的工作承担者 | 当 Agent 真正进入企业流程，挑战不再只是「如何把 AI 做出来」，而是哪些工作可以交给 AI、如何验收结果，以及怎样管理它的权限、成本与风险 | 1",
       "importance_score": 8
-    },
-    {
-      "title": "新一代全国产超节点发布，提升我国算力供给能力",
-      "source": "界面新闻",
-      "url": "https://www.jiemian.com/article/15449765.html",
-      "publish_time": "2026-12-15",
-      "category": "AI 产业",
-      "summary": "国家先进计算产业创新中心消息，新一代全国产超节点今天（12月15日）发布，将促进我国高端算力供给能力进一步提升，为算力网建设提供技术支撑",
-      "importance_score": 8
-    },
-    {
-      "title": "国产超节点，“旗舰”来了！",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517388.html",
-      "publish_time": "2026-12-15",
-      "category": "AI 综合",
-      "summary": "就在几天前，OpenAI发布新一代旗舰模型GPT-6 | 大模型又一次突破能力边界，也给AI Infra行业抛出了一道新题",
-      "importance_score": 9
     },
     {
       "title": "2万+大学生涌入CANN开源社区搞开发",
@@ -48,12 +30,12 @@
       "importance_score": 9
     },
     {
-      "title": "Qwen-SVG离大谱，连声音都能Coding了",
+      "title": "李连杰，已经在用Seedance 2.6了！",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/516721.html",
-      "publish_time": "2026-12-12",
+      "url": "https://www.qbitai.com/2026/12/517567.html",
+      "publish_time": "2026-12-16",
       "category": "AI 综合",
-      "summary": "我以为口头说说Coding生万物，没想到你们这帮人居然玩儿真的…… 全新技术Qwen-SVG，以纯代码表征实现视觉、语言与音频的统一生成",
+      "summary": "就在刚刚，字节在今年的火山引擎FORCE大会上，正式发布了新一代视频生成模型——Seedance 2",
       "importance_score": 9
     },
     {
@@ -66,12 +48,12 @@
       "importance_score": 9
     },
     {
-      "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
+      "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517350.html",
-      "publish_time": "2026-12-15",
+      "url": "https://www.qbitai.com/2026/12/517531.html",
+      "publish_time": "2026-12-16",
       "category": "AI 综合",
-      "summary": "但重要前提是：Real2Sim2Real的Gap必须突破 | △影溯发布国内个全链路开源Real2Sim2Real系统 影溯科技（InSpatio）发布了一套Real2Sim2Real全链路系统，听说是国内首家全链路开源的",
+      "summary": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1 | 1 12 月 14 日，模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Li...",
       "importance_score": 9
     },
     {
@@ -84,12 +66,30 @@
       "importance_score": 9
     },
     {
-      "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+      "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517395.html",
-      "publish_time": "2026-12-15",
+      "url": "https://www.qbitai.com/2026/12/517538.html",
+      "publish_time": "2026-12-16",
       "category": "AI 综合",
-      "summary": "世界模型不必二选一，群核开始批量生产机器人训练教材 | 上个月，伯克利拿下CoRL 2026最佳论文的SuperMimic，将人形机器人的训练算力需求降低了约1000倍，也把具身智能圈对仿真训练的关注推到了一个前所未有的高度",
+      "summary": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一 | 芯片行业有句行话：流片之前，所有的钱都还在纸上",
+      "importance_score": 9
+    },
+    {
+      "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517519.html",
+      "publish_time": "2026-12-16",
+      "category": "AI 综合",
+      "summary": "而且还不光这一款，更多的开源版Skydive还在不断涌现",
+      "importance_score": 9
+    },
+    {
+      "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517585.html",
+      "publish_time": "2026-12-16",
+      "category": "AI 综合",
+      "summary": "今年8月初，这套拆层与文字矢量化能力就已经上线，比谷歌整整早了4个月",
       "importance_score": 9
     }
   ]
