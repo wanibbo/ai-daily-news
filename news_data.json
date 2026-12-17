@@ -1,21 +1,21 @@
 {
-  "update_time": "2026-12-16T10:50:02.033831",
-  "total_items": 23,
+  "update_time": "2026-12-17T04:20:22.093854",
+  "total_items": 24,
   "top_items": [
     {
-      "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
+      "title": "腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517527.html",
-      "publish_time": "2026-12-16",
+      "url": "https://www.qbitai.com/2026/12/517675.html",
+      "publish_time": "2026-12-17",
       "category": "AI 综合",
-      "summary": "华为云与上海任意门科技有限公司（简称“任意门”）、上海元汐星频通信科技有限公司（简称“元汐”）联合发布多场景交互AI硬件解决方案，该方案落地的首款AI硬件“元力星星”在发布会上亮相",
+      "summary": "5 preview综合能力提升超过30% 12月17日，腾讯混元正式发布混元图像3 | 这是一款可实现精准编辑的高性价比专业级生图模型，在可控性、一致性和交付质量上全面提升",
       "importance_score": 9
     },
     {
-      "title": "阿里云服务域专家解题力如何通过Personal Agent放大｜AICon北京",
+      "title": "TGR：腾讯新一代生成式推荐系统探索｜AICon北京",
       "source": "InfoQ",
-      "url": "https://www.infoq.cn/article/2km9lEg9CQYADjjtV5l1",
-      "publish_time": "2026-12-16",
+      "url": "https://www.infoq.cn/article/5WyACFxyC61GFM5mlq6t",
+      "publish_time": "2026-12-17",
       "category": "AI 技术",
       "summary": "AI 正在从回答问题的辅助工具，走向能够理解目标、调用系统并完成任务的工作承担者 | 当 Agent 真正进入企业流程，挑战不再只是「如何把 AI 做出来」，而是哪些工作可以交给 AI、如何验收结果，以及怎样管理它的权限、成本与风险 | 1",
       "importance_score": 8
@@ -39,21 +39,21 @@
       "importance_score": 9
     },
     {
+      "title": "浙大博士的JEPA还没发，开源复现版本都有2个了",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517659.html",
+      "publish_time": "2026-12-17",
+      "category": "AI 综合",
+      "summary": "短短两天，GitHub上杀出两个开源JEPA项目——open_solved_jepa和Roll-JEPA",
+      "importance_score": 9
+    },
+    {
       "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
       "source": "量子位",
       "url": "https://www.qbitai.com/2026/12/516751.html",
       "publish_time": "2026-12-13",
       "category": "AI 综合",
       "summary": "人类苦苦研究了167年的黎曼猜想，被AI一题多解了…… OpenAI也带着自己的证明杀过来了，走的还是一条不同的证明路线 | 祭出了一套AI自己发展出来的新数学理论，从研究矩阵乘法的计算复杂度，一路干到了黎曼猜想 | 145页论文、近20万",
-      "importance_score": 9
-    },
-    {
-      "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517531.html",
-      "publish_time": "2026-12-16",
-      "category": "AI 综合",
-      "summary": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1 | 1 12 月 14 日，模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Li...",
       "importance_score": 9
     },
     {
@@ -75,12 +75,12 @@
       "importance_score": 9
     },
     {
-      "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
+      "title": "机器人模型一夜跨越！PI祭出π₁，以Qwen打底，大睡理论又赢了",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517519.html",
-      "publish_time": "2026-12-16",
+      "url": "https://www.qbitai.com/2026/12/517636.html",
+      "publish_time": "2026-12-17",
       "category": "AI 综合",
-      "summary": "而且还不光这一款，更多的开源版Skydive还在不断涌现",
+      "summary": "今晨，硅谷具身智能明星公司PI发布了新一代机器人基础模型π₁",
       "importance_score": 9
     },
     {

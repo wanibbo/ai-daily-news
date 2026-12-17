@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-17",
+  "update_time": "2026-12-17T04:20:22.094448",
+  "total_items": 10,
+  "top_items": [
+    {
+      "title": "腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517675.html",
+      "publish_time": "2026-12-17",
+      "category": "AI 综合",
+      "summary": "5 preview综合能力提升超过30% 12月17日，腾讯混元正式发布混元图像3 | 这是一款可实现精准编辑的高性价比专业级生图模型，在可控性、一致性和交付质量上全面提升",
+      "importance_score": 9
+    },
+    {
+      "title": "TGR：腾讯新一代生成式推荐系统探索｜AICon北京",
+      "source": "InfoQ",
+      "url": "https://www.infoq.cn/article/5WyACFxyC61GFM5mlq6t",
+      "publish_time": "2026-12-17",
+      "category": "AI 技术",
+      "summary": "AI 正在从回答问题的辅助工具，走向能够理解目标、调用系统并完成任务的工作承担者 | 当 Agent 真正进入企业流程，挑战不再只是「如何把 AI 做出来」，而是哪些工作可以交给 AI、如何验收结果，以及怎样管理它的权限、成本与风险 | 1",
+      "importance_score": 8
+    },
+    {
+      "title": "2万+大学生涌入CANN开源社区搞开发",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517230.html",
+      "publish_time": "2026-12-14",
+      "category": "AI 综合",
+      "summary": "国内一个底层AI软件开源社区，正在以惊人的速度聚拢开发者 | 截至12月1日，开源一年多的昇腾CANN，已经汇聚超过2 | 5万名开发者，其中85%以上为非华为贡献者，有效贡献代码超过4672万行，开源仓下载量超过9678万次，社区活...",
+      "importance_score": 9
+    },
+    {
+      "title": "李连杰，已经在用Seedance 2.6了！",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517567.html",
+      "publish_time": "2026-12-16",
+      "category": "AI 综合",
+      "summary": "就在刚刚，字节在今年的火山引擎FORCE大会上，正式发布了新一代视频生成模型——Seedance 2",
+      "importance_score": 9
+    },
+    {
+      "title": "浙大博士的JEPA还没发，开源复现版本都有2个了",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517659.html",
+      "publish_time": "2026-12-17",
+      "category": "AI 综合",
+      "summary": "短短两天，GitHub上杀出两个开源JEPA项目——open_solved_jepa和Roll-JEPA",
+      "importance_score": 9
+    },
+    {
+      "title": "仅145页论文！黎曼猜想被OpenAI用全新方法证明",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/516751.html",
+      "publish_time": "2026-12-13",
+      "category": "AI 综合",
+      "summary": "人类苦苦研究了167年的黎曼猜想，被AI一题多解了…… OpenAI也带着自己的证明杀过来了，走的还是一条不同的证明路线 | 祭出了一套AI自己发展出来的新数学理论，从研究矩阵乘法的计算复杂度，一路干到了黎曼猜想 | 145页论文、近20万",
+      "importance_score": 9
+    },
+    {
+      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517454.html",
+      "publish_time": "2026-12-15",
+      "category": "AI 综合",
+      "summary": "3 Astra发布没几天，我们也看到了这么一个作品",
+      "importance_score": 9
+    },
+    {
+      "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517538.html",
+      "publish_time": "2026-12-16",
+      "category": "AI 综合",
+      "summary": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一 | 芯片行业有句行话：流片之前，所有的钱都还在纸上",
+      "importance_score": 9
+    },
+    {
+      "title": "机器人模型一夜跨越！PI祭出π₁，以Qwen打底，大睡理论又赢了",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517636.html",
+      "publish_time": "2026-12-17",
+      "category": "AI 综合",
+      "summary": "今晨，硅谷具身智能明星公司PI发布了新一代机器人基础模型π₁",
+      "importance_score": 9
+    },
+    {
+      "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517585.html",
+      "publish_time": "2026-12-16",
+      "category": "AI 综合",
+      "summary": "今年8月初，这套拆层与文字矢量化能力就已经上线，比谷歌整整早了4个月",
+      "importance_score": 9
+    }
+  ]
+}
