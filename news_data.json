@@ -1,25 +1,7 @@
 {
-  "update_time": "2026-12-17T04:20:22.093854",
+  "update_time": "2026-12-18T03:40:03.603762",
   "total_items": 24,
   "top_items": [
-    {
-      "title": "腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517675.html",
-      "publish_time": "2026-12-17",
-      "category": "AI 综合",
-      "summary": "5 preview综合能力提升超过30% 12月17日，腾讯混元正式发布混元图像3 | 这是一款可实现精准编辑的高性价比专业级生图模型，在可控性、一致性和交付质量上全面提升",
-      "importance_score": 9
-    },
-    {
-      "title": "TGR：腾讯新一代生成式推荐系统探索｜AICon北京",
-      "source": "InfoQ",
-      "url": "https://www.infoq.cn/article/5WyACFxyC61GFM5mlq6t",
-      "publish_time": "2026-12-17",
-      "category": "AI 技术",
-      "summary": "AI 正在从回答问题的辅助工具，走向能够理解目标、调用系统并完成任务的工作承担者 | 当 Agent 真正进入企业流程，挑战不再只是「如何把 AI 做出来」，而是哪些工作可以交给 AI、如何验收结果，以及怎样管理它的权限、成本与风险 | 1",
-      "importance_score": 8
-    },
     {
       "title": "2万+大学生涌入CANN开源社区搞开发",
       "source": "量子位",
@@ -30,21 +12,30 @@
       "importance_score": 9
     },
     {
+      "title": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
+      "source": "InfoQ",
+      "url": "https://www.infoq.cn/article/ID6JaD188Bir1ildILN4",
+      "publish_time": "2026-12-17",
+      "category": "AI 技术",
+      "summary": "北京时间 12 月 17 日凌晨，谷歌 DeepMind 正式发布了两款实时语音模型，分别为Gemini Live 1 和 Gemini Live Duplex 1 | 翻阅谷歌同步发布的技术论文、模型卡和开发者文档后，可以发现，两款...",
+      "importance_score": 9
+    },
+    {
+      "title": "AI交易退潮叠加货币政策收紧，全球股市年内涨幅接近“归零”",
+      "source": "界面新闻",
+      "url": "https://www.jiemian.com/article/15458447.html",
+      "publish_time": "2026-12-18",
+      "category": "AI 产业",
+      "summary": "AI交易退潮叠加货币政策收紧，全球股市年内涨幅接近“归零” 就在数月前，对人工智能盈利前景的乐观预期还曾推动多国股市逼近历史高位 | 近日，全球股市持续调整，2026年以来的涨幅已接近回吐殆尽 | Wind数据显示，截至12月16日，MSC",
+      "importance_score": 8
+    },
+    {
       "title": "李连杰，已经在用Seedance 2.6了！",
       "source": "量子位",
       "url": "https://www.qbitai.com/2026/12/517567.html",
       "publish_time": "2026-12-16",
       "category": "AI 综合",
       "summary": "就在刚刚，字节在今年的火山引擎FORCE大会上，正式发布了新一代视频生成模型——Seedance 2",
-      "importance_score": 9
-    },
-    {
-      "title": "浙大博士的JEPA还没发，开源复现版本都有2个了",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517659.html",
-      "publish_time": "2026-12-17",
-      "category": "AI 综合",
-      "summary": "短短两天，GitHub上杀出两个开源JEPA项目——open_solved_jepa和Roll-JEPA",
       "importance_score": 9
     },
     {
@@ -66,30 +57,39 @@
       "importance_score": 9
     },
     {
-      "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
+      "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517538.html",
-      "publish_time": "2026-12-16",
-      "category": "AI 综合",
-      "summary": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一 | 芯片行业有句行话：流片之前，所有的钱都还在纸上",
-      "importance_score": 9
-    },
-    {
-      "title": "机器人模型一夜跨越！PI祭出π₁，以Qwen打底，大睡理论又赢了",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517636.html",
+      "url": "https://www.qbitai.com/2026/12/517786.html",
       "publish_time": "2026-12-17",
       "category": "AI 综合",
-      "summary": "今晨，硅谷具身智能明星公司PI发布了新一代机器人基础模型π₁",
+      "summary": "威云创达以空间智能与异构算力底座支撑物理AI落地 12月12日至13日，2026亚太科研与工程智能大会在上海科学会堂举行 | 大会以「智启科研全新范式·共筑亚太创新生态」为主题，聚焦 AI for Science、物理 AI与具身智能、AI",
       "importance_score": 9
     },
     {
-      "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
+      "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517585.html",
-      "publish_time": "2026-12-16",
+      "url": "https://www.qbitai.com/2026/12/517829.html",
+      "publish_time": "2026-12-17",
       "category": "AI 综合",
-      "summary": "今年8月初，这套拆层与文字矢量化能力就已经上线，比谷歌整整早了4个月",
+      "summary": "文本与代码抹平了硬件差异，一个基础模型的突破，几乎可以零边际成本地流向全球数亿台终端",
+      "importance_score": 9
+    },
+    {
+      "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517821.html",
+      "publish_time": "2026-12-17",
+      "category": "AI 综合",
+      "summary": "整理会议纪要、润色工作邮件、写写文案稿子，省出十几分钟时间，觉得自己似乎跟上了时代 | 但有一群人，现在已经把AI变成了24小时连轴转的科研机器 | 三个月时间，他们用它啃下了2800多个学术界悬而未决的开放问题，而且已经从数学一路做进了量",
+      "importance_score": 9
+    },
+    {
+      "title": "L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/517852.html",
+      "publish_time": "2026-12-18",
+      "category": "AI 综合",
+      "summary": "量子位ROBO | 公众号 AI4ROBO 智己今年最看重的一款车——智己LS9 2 | 为了把这台压轴旗舰推向更大的家庭市场，智己调动了上汽核心的底盘技术，外部供应链也选了一批当下高规格的方案： 全线控灵蜥底盘、双向24度后轮转向、英伟达",
       "importance_score": 9
     }
   ]
