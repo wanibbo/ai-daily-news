@@ -1,14 +1,14 @@
 {
-  "update_time": "2026-12-20T03:17:53.834875",
-  "total_items": 23,
+  "update_time": "2026-12-21T03:40:29.568050",
+  "total_items": 20,
   "top_items": [
     {
-      "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
+      "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517864.html",
-      "publish_time": "2026-12-18",
+      "url": "https://www.qbitai.com/2026/12/518186.html",
+      "publish_time": "2026-12-20",
       "category": "AI 综合",
-      "summary": "听雨 发自 凹非寺 量子位|公众号QbitAI 刚刚，《金融时报》揭开了谷歌首席科学家Jeff Dean离职的真正内幕 | 把这位顶级技术大神挤走的幕后推手，正是谷歌联合创始人谢尔盖·布林（Sergey Brin） | 效力谷歌整整27年，",
+      "summary": "henry 发自 凹非寺量子位 | 公众号 QbitAI 最近，关于「国芯训推国模」的消息，可谓是一个接一个地往外冒： 一边是DeepSeek在昇腾950DT上跑起联合训练、开源一整套昇腾950算子库； 另一边，阶跃、MiniMax也先后让",
       "importance_score": 9
     },
     {
@@ -21,30 +21,12 @@
       "importance_score": 8
     },
     {
-      "title": "世界人工智能合作组织进入实体化运行新阶段",
-      "source": "界面新闻",
-      "url": "https://www.jiemian.com/article/15466612.html",
+      "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/518024.html",
       "publish_time": "2026-12-20",
-      "category": "AI 产业",
-      "summary": "12月19日，世界人工智能合作组织理事会全体会议在上海举行 | 会议审议通过理事会议事规则、秘书处工作条例等，任命首任秘书长，围绕2027年合作组织重点工作进行深入交流，形成广泛共识，标志着世界人工智能合作组织进入实体化运行的新阶段",
-      "importance_score": 8
-    },
-    {
-      "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517995.html",
-      "publish_time": "2026-12-19",
       "category": "AI 综合",
-      "summary": "程浅 发自 凹非寺 量子位|公众号QbitAI 菲尔兹奖得主也开始用AI写论文了，一天发了189页数学论文 | 然而里面的内容，可能还没有人类能完全理解…… 最新消息，2014年菲尔兹奖得主、普林斯顿大学数学教授Manjul Bhargav",
-      "importance_score": 9
-    },
-    {
-      "title": "2万+大学生涌入CANN开源社区搞开发",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517230.html",
-      "publish_time": "2026-12-14",
-      "category": "AI 综合",
-      "summary": "国内一个底层AI软件开源社区，正在以惊人的速度聚拢开发者 | 截至12月1日，开源一年多的昇腾CANN，已经汇聚超过2 | 5万名开发者，其中85%以上为非华为贡献者，有效贡献代码超过4672万行，开源仓下载量超过9678万次，社区活...",
+      "summary": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0 | 0001%的前沿实验室内部人员 刚刚，硅谷顶级独立风投人Elad Gil扔出一篇重磅长文，抛出了这个极具冲击力的判断 | 作为硅谷最敏锐的“独角兽捕手”之一，El",
       "importance_score": 9
     },
     {
@@ -57,39 +39,57 @@
       "importance_score": 9
     },
     {
-      "title": "李连杰，已经在用Seedance 2.6了！",
+      "title": "李斌回应单电机「违背祖训」：打脸就打吧！",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517567.html",
-      "publish_time": "2026-12-16",
+      "url": "https://www.qbitai.com/2026/12/518279.html",
+      "publish_time": "2026-12-21",
       "category": "AI 综合",
-      "summary": "就在刚刚，字节在今年的火山引擎FORCE大会上，正式发布了新一代视频生成模型——Seedance 2",
+      "summary": "88万元起、明年4月交付的全新ET5T，发布后同期预订量创下蔚来历代车型纪录",
       "importance_score": 9
     },
     {
-      "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+      "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/518011.html",
-      "publish_time": "2026-12-19",
+      "url": "https://www.qbitai.com/2026/12/518200.html",
+      "publish_time": "2026-12-20",
       "category": "AI 综合",
-      "summary": "」 前段时间，他拿出一个亿做的「国内首个科幻3A」《时空低语》，发布了首支PV | PV一上线，就因粗糙的女主建模、迷惑的游戏剧情以及缝合的人物角色而被玩家批得体无完肤",
+      "summary": "编辑部 整理自 MEET2027量子位 | 公众号QbitAI 从端侧多模态模型首次结合NPU在手机上跑通，到百亿参数级的MoE大模型无损上端，曾经作为远景的端侧智能，已经悄然推进到规模化落地的前夜 | 在这场演进中，面壁智能联席首席科学家",
       "importance_score": 9
     },
     {
-      "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+      "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/518009.html",
-      "publish_time": "2026-12-19",
+      "url": "https://www.qbitai.com/2026/12/518022.html",
+      "publish_time": "2026-12-20",
       "category": "AI 综合",
-      "summary": "衡宇 发自 凹非寺 量子位|公众号QbitAI 万万没想到，程序员还没来得及转行学汽修，AI已经先学会了…… 爽玩GPT-6 | 3 Astra的过程中，有海外网友把一段汽车异响录音扔给了它",
+      "summary": "就在刚刚，论文被引超10万次的普林斯顿大学助理教授刘壮（Zhuang Liu），把自己过去10年积累的AI论文写作经验，一股脑儿开源了",
       "importance_score": 9
     },
     {
-      "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+      "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/517999.html",
-      "publish_time": "2026-12-19",
+      "url": "https://www.qbitai.com/2026/12/518025.html",
+      "publish_time": "2026-12-20",
       "category": "AI 综合",
-      "summary": "程浅 发自 凹非寺量子位 | 公众号QbitAI 「我原本可以靠Mythos大赚特赚、碾压竞争对手，但Anthropic选择了不这么做 | 」 就在刚刚，Anthropic CEO Dario接受了著名科技博主Cleo Abram长达一小时",
+      "summary": "12月17日，赛力斯旗下物理AI品牌AIROB，正式发布消费级四足机器人Brio，定位“全能物理AI助手”，完整继承了R11在商用一线打磨出的实战功底",
+      "importance_score": 9
+    },
+    {
+      "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/518072.html",
+      "publish_time": "2026-12-20",
+      "category": "AI 综合",
+      "summary": "henry 发自 凹非寺量子位 | 公众号 QbitAI 没想到最近上蹿下跳、成天攻破这，攻破那的网络安全AI，竟然会被区区一个俄罗斯方块给迷得走不动道～ 在网络安全公司Tracebit的最新攻防测试里，原本被派去模拟黑客、限时两小时攻破亚",
+      "importance_score": 9
+    },
+    {
+      "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/518027.html",
+      "publish_time": "2026-12-20",
+      "category": "AI 综合",
+      "summary": "未来，需要打通从科学问题定义到自主实验验证的完整闭环，实现从多模态理解、跨模态思考到物理交互的能力跨越 | 要跑通这个闭环，大模型首先要突破人类的感知边界",
       "importance_score": 9
     }
   ]
