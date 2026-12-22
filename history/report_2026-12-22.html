@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 日报简讯 - 2026-12-22</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: linear-gradient(135deg, #1e3a5f 0%, #2d5a87 100%);
+            min-height: 100vh;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+            padding: 10px;
+        }
+        .container { max-width: 1100px; margin: 0 auto; display: flex; gap: 16px; }
+        .main-content { flex: 1; }
+        .sidebar {
+            width: 220px;
+            flex-shrink: 0;
+        }
+        .header-card {
+            background: rgba(255,255,255,0.98);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 14px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            text-align: center;
+        }
+        .header-title {
+            font-size: 26px;
+            font-weight: bold;
+            background: linear-gradient(135deg, #1e3a5f, #2d5a87);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 6px;
+        }
+        .history-card {
+            background: rgba(255,255,255,0.95);
+            border-radius: 12px;
+            padding: 16px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            position: sticky;
+            top: 10px;
+        }
+        .history-title {
+            font-size: 16px;
+            font-weight: bold;
+            color: #1e3a5f;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #e0e7ff;
+        }
+        .history-link {
+            display: block;
+            padding: 8px 12px;
+            margin-bottom: 6px;
+            background: #f8fafc;
+            border-radius: 6px;
+            color: #2d5a87;
+            text-decoration: none;
+            font-size: 13px;
+            transition: all 0.2s;
+        }
+        .history-link:hover {
+            background: #e0e7ff;
+            transform: translateX(4px);
+        }
+        .news-item {
+            background: rgba(255,255,255,0.98);
+            border-radius: 10px;
+            padding: 14px;
+            margin-bottom: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+            display: flex;
+            gap: 14px;
+        }
+        .news-number {
+            background: linear-gradient(135deg, #1e3a5f, #2d5a87);
+            color: white;
+            width: 70px;
+            min-width: 70px;
+            height: 100%;
+            min-height: 120px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 36px;
+            flex-shrink: 0;
+        }
+        .news-content { flex: 1; }
+        .news-title-row {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 8px;
+        }
+        .news-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: #1e293b;
+            line-height: 1.4;
+            flex: 1;
+        }
+        .news-title a { color: #1e3a5f; text-decoration: none; }
+        .news-title a:hover { text-decoration: underline; }
+        .read-more {
+            color: #2d5a87;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 13px;
+            white-space: nowrap;
+        }
+        .news-meta {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 8px;
+            flex-wrap: wrap;
+        }
+        .news-badge { padding: 3px 10px; border-radius: 12px; font-size: 12px; font-weight: 600; }
+        .news-source { background: #e0e7ff; color: #3730a3; padding: 3px 10px; border-radius: 12px; font-size: 12px; font-weight: 500; }
+        .news-time { color: #94a3b8; font-size: 12px; margin-left: auto; }
+        .news-summary {
+            color: #475569;
+            line-height: 1.6;
+            padding: 10px;
+            background: #f8fafc;
+            border-radius: 6px;
+            border-left: 3px solid #3a7ca5;
+            font-size: 14px;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+        }
+        @media (max-width: 900px) {
+            .container { flex-direction: column; }
+            .sidebar { width: 100%; }
+            .history-card { position: static; }
+        }
+        @media (max-width: 640px) {
+            body { padding: 6px; }
+            .header-card { padding: 16px; }
+            .header-title { font-size: 22px; }
+            .news-item { padding: 10px; gap: 10px; }
+            .news-number { width: 55px; min-width: 55px; min-height: 90px; font-size: 28px; }
+            .news-title { font-size: 15px; }
+            .news-title-row { flex-direction: column; }
+            .read-more { margin-top: 6px; }
+            .news-summary { font-size: 13px; }
+            .news-time { width: 100%; margin-top: 4px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="main-content">
+            <div class="header-card">
+                <h1 class="header-title">🤖 AI 日报简讯</h1>
+                <p class="text-slate-600 text-sm">2026-12-22 05:13:10</p>
+            </div>
+            <div id="news-list">
+        <div class="news-item">
+            <div class="news-number">1</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.infoq.cn/article/b7GIPYQW8Sf9I3szHBhA" target="_blank">Anthropic，吃完了开源的饭，开始掀桌子</a></h3>
+                    <a href="https://www.infoq.cn/article/b7GIPYQW8Sf9I3szHBhA" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 8</span>
+                    <span class="news-source">InfoQ</span>
+                    <span class="news-time">📅 2026-12-21</span>
+                </div>
+                <p class="news-summary">12 月下旬，Anthropic 正在经历自成立以来最严峻的信任风暴 | 导火索是两天之内接连引爆的两起事件：先是 12 月 18 日，Anthropic 宣布自下一代 Claude Opus 起，全面拦截外部用户的大模型预训练研究，唯独自</p>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <div class="news-number">2</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.infoq.cn/article/b7GIPYQW8Sf9I3szHBhA" target="_blank">Anthropic，吃完了开源的饭，开始掀桌子</a></h3>
+                    <a href="https://www.infoq.cn/article/b7GIPYQW8Sf9I3szHBhA" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 8</span>
+                    <span class="news-source">InfoQ</span>
+                    <span class="news-time">📅 2026-12-21</span>
+                </div>
+                <p class="news-summary">12 月下旬，Anthropic 正在经历自成立以来最严峻的信任风暴 | 导火索是两天之内接连引爆的两起事件：先是 12 月 18 日，Anthropic 宣布自下一代 Claude Opus 起，全面拦截外部用户的大模型预训练研究，唯独自</p>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <div class="news-number">3</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.infoq.cn/article/sNQiicKGVyu7eYfzWcPX" target="_blank">美团企业级 Agent 平台实践：从手脑分离到人机协作</a></h3>
+                    <a href="https://www.infoq.cn/article/sNQiicKGVyu7eYfzWcPX" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 8</span>
+                    <span class="news-source">InfoQ</span>
+                    <span class="news-time">📅 2026-12-15</span>
+                </div>
+                <p class="news-summary">当 Agent 开始进入企业生产环境，平台需要同时回答几个问题：怎样让大量用户以可接受的成本使用 Agent | 怎样让 Agent 持续完成任务，并与人的工作流程衔接起来</p>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <div class="news-number">4</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.infoq.cn/article/7KuQjT5O5XjlqWUC0cK8" target="_blank">Anthropic 敦促开发者从智能体治理框架中移除过时的结构</a></h3>
+                    <a href="https://www.infoq.cn/article/7KuQjT5O5XjlqWUC0cK8" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 8</span>
+                    <span class="news-source">InfoQ</span>
+                    <span class="news-time">📅 2026-12-22</span>
+                </div>
+                <p class="news-summary">Anthropic 发布了一份由 Lance Martin 撰写的指南“解除智能体治理框架的桎梏（Unhobbling Agent Harnesses）”</p>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <div class="news-number">5</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ" target="_blank">AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界</a></h3>
+                    <a href="https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 8</span>
+                    <span class="news-source">InfoQ</span>
+                    <span class="news-time">📅 2026-12-20</span>
+                </div>
+                <p class="news-summary">12 月 18-19 日，由极客邦旗下 InfoQ 中国主办的 AICon 全球人工智能开发与应用大会·北京站精彩落幕 | 来自开发、架构、技术管理和产业一线的 900+ 余位从业者齐聚现场，围绕 AI 进入生产系统后的系统规模、任务效果、</p>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <div class="news-number">6</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.infoq.cn/article/x0Vl4gjL1QQvfMmsVVD3" target="_blank">从 Harness 到 Loop：阿福 Agent 小队如何处理持续涌入的线上 Badcase</a></h3>
+                    <a href="https://www.infoq.cn/article/x0Vl4gjL1QQvfMmsVVD3" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 8</span>
+                    <span class="news-source">InfoQ</span>
+                    <span class="news-time">📅 2026-12-17</span>
+                </div>
+                <p class="news-summary">当线上 Agent 开始承接真实业务，badcase 就不再是零散个案，而是每天持续涌入、必须被稳定消化的一类工程问题 | Agent 可以帮忙定位、修改和验证，但发现、分派、关单仍然卡在人手里，单点修复速度提上去了，整体处理时间却没有变 </p>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <div class="news-number">7</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.infoq.cn/article/Gc4ii4vamJ46Wq0ozmhI" target="_blank">被大模型折腾了一年，Linux“二号人物”坦言：Al 翻出几十年的旧账，接下来18个月会很难熬</a></h3>
+                    <a href="https://www.infoq.cn/article/Gc4ii4vamJ46Wq0ozmhI" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 8</span>
+                    <span class="news-source">InfoQ</span>
+                    <span class="news-time">📅 2026-12-22</span>
+                </div>
+                <p class="news-summary">今年，先后有两家公司给 Linux 内核安全团队发来邮件 | 巧的是，两家公司声称发现的安全漏洞数量一模一样，都是 100 个 | “我也不知道为什么，他们似乎特别喜欢 100 这个数字</p>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <div class="news-number">8</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.infoq.cn/article/rWxbbIqlkz0vbFX2DBj5" target="_blank">Jeff Dean、吴恩达携75大佬阻击开源“实名制”：奥特曼和 Dario 手里的 AI 更危险</a></h3>
+                    <a href="https://www.infoq.cn/article/rWxbbIqlkz0vbFX2DBj5" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 8</span>
+                    <span class="news-source">InfoQ</span>
+                    <span class="news-time">📅 2026-12-21</span>
+                </div>
+                <p class="news-summary">就在这两天，硅谷技术圈的这场开源保卫战彻底升级 | 一份由开源情报基金会（Open Intelligence Foundation）发起的公开信在 X 和 Hacker News 上彻夜刷屏 | 最新统计显示，100 位极具影响力的 ...</p>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <div class="news-number">9</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.infoq.cn/article/JEybc1fjWUhsmVKiNw7Z" target="_blank">终结“写给人看的代码”：Anthropic 开源新语言 Rattle，目标是比 Rust 快 10 倍</a></h3>
+                    <a href="https://www.infoq.cn/article/JEybc1fjWUhsmVKiNw7Z" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 8</span>
+                    <span class="news-source">InfoQ</span>
+                    <span class="news-time">📅 2026-12-21</span>
+                </div>
+                <p class="news-summary">12 月 17 日，Anthropic 在 GitHub 上悄然开源了一门名为 Rattle 的编程语言（Apache 2</p>
+            </div>
+        </div>
+        </div>
+            <div class="text-center text-white/70 text-xs mt-8">
+                <p>数据来源于量子位、InfoQ、界面新闻、虎嗅网等主流媒体</p>
+                <p class="mt-1">更新：2026-12-22 05:13:10</p>
+            </div>
+        </div>
+        <div class="sidebar">
+            <div class="history-card">
+                <h2 class="history-title">📁 历史日报</h2>
+                <div class="history-list">
+                    <a href="history/report_2026-12-22.html" class="history-link">📅 2026-12-22</a><a href="history/report_2026-12-21.html" class="history-link">📅 2026-12-21</a><a href="history/report_2026-12-20.html" class="history-link">📅 2026-12-20</a><a href="history/report_2026-12-19.html" class="history-link">📅 2026-12-19</a><a href="history/report_2026-12-18.html" class="history-link">📅 2026-12-18</a><a href="history/report_2026-12-17.html" class="history-link">📅 2026-12-17</a><a href="history/report_2026-12-16.html" class="history-link">📅 2026-12-16</a><a href="history/report_2026-12-15.html" class="history-link">📅 2026-12-15</a><a href="history/report_2026-12-14.html" class="history-link">📅 2026-12-14</a><a href="history/report_2026-12-13.html" class="history-link">📅 2026-12-13</a><a href="history/report_2026-12-12.html" class="history-link">📅 2026-12-12</a><a href="history/report_2026-12-11.html" class="history-link">📅 2026-12-11</a><a href="history/report_2026-12-10.html" class="history-link">📅 2026-12-10</a><a href="history/report_2026-12-09.html" class="history-link">📅 2026-12-09</a><a href="history/report_2026-12-08.html" class="history-link">📅 2026-12-08</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
