@@ -1,87 +1,96 @@
 {
-  "update_time": "2026-12-22T05:13:10.256638",
-  "total_items": 9,
+  "update_time": "2026-12-23T04:29:55.155250",
+  "total_items": 23,
   "top_items": [
     {
-      "title": "Anthropic，吃完了开源的饭，开始掀桌子",
+      "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/518892.html",
+      "publish_time": "2026-12-23",
+      "category": "AI 综合",
+      "summary": "北京时间今晨，SpaceX星舰第16次试飞完成历史性突破，人类首次在一次轨道发射任务中实现两级运载火箭完整回收 | 他也直接点明了这一突破对人类迈向多行星文明的意义 | 可重复使用是让生命实现多行星化所需的根本性突破，因为从实际操作角...",
+      "importance_score": 9
+    },
+    {
+      "title": "Uber 如何验证智能体技能能否提升效果",
       "source": "InfoQ",
-      "url": "https://www.infoq.cn/article/b7GIPYQW8Sf9I3szHBhA",
-      "publish_time": "2026-12-21",
+      "url": "https://www.infoq.cn/article/iJjwo0ADasjXiAthrzyi",
+      "publish_time": "2026-12-23",
       "category": "AI 技术",
-      "summary": "12 月下旬，Anthropic 正在经历自成立以来最严峻的信任风暴 | 导火索是两天之内接连引爆的两起事件：先是 12 月 18 日，Anthropic 宣布自下一代 Claude Opus 起，全面拦截外部用户的大模型预训练研究，唯独自",
+      "summary": "Uber 工程团队最近分享了他们如何测试某项智能体技能是否真的提升了任务表现：他们在隔离环境中分别运行带技能和不带技能的同一组提示词，然后让评审比较两个输出并选出哪个表现更优，但评审并不知道哪个输出使用了技能 | 由于模型本身会发生变化，他",
       "importance_score": 8
     },
     {
-      "title": "Anthropic，吃完了开源的饭，开始掀桌子",
-      "source": "InfoQ",
-      "url": "https://www.infoq.cn/article/b7GIPYQW8Sf9I3szHBhA",
-      "publish_time": "2026-12-21",
-      "category": "AI 技术",
-      "summary": "12 月下旬，Anthropic 正在经历自成立以来最严峻的信任风暴 | 导火索是两天之内接连引爆的两起事件：先是 12 月 18 日，Anthropic 宣布自下一代 Claude Opus 起，全面拦截外部用户的大模型预训练研究，唯独自",
+      "title": "A股午评：创业板指半日跌超1%，全市场超4500只个股飘绿，空间计算、物理AI、房地产等概念走弱",
+      "source": "界面新闻",
+      "url": "https://www.jiemian.com/article/15479387.html",
+      "publish_time": "2026-12-23",
+      "category": "AI 产业",
+      "summary": "12月23日，A股三大指数早盘集体下跌，截至午间收盘，上证指数跌0",
       "importance_score": 8
     },
     {
-      "title": "美团企业级 Agent 平台实践：从手脑分离到人机协作",
-      "source": "InfoQ",
-      "url": "https://www.infoq.cn/article/sNQiicKGVyu7eYfzWcPX",
-      "publish_time": "2026-12-15",
-      "category": "AI 技术",
-      "summary": "当 Agent 开始进入企业生产环境，平台需要同时回答几个问题：怎样让大量用户以可接受的成本使用 Agent | 怎样让 Agent 持续完成任务，并与人的工作流程衔接起来",
-      "importance_score": 8
-    },
-    {
-      "title": "Anthropic 敦促开发者从智能体治理框架中移除过时的结构",
-      "source": "InfoQ",
-      "url": "https://www.infoq.cn/article/7KuQjT5O5XjlqWUC0cK8",
+      "title": "腾势Z9S预售，迪迪虾也要上车了",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/518830.html",
       "publish_time": "2026-12-22",
-      "category": "AI 技术",
-      "summary": "Anthropic 发布了一份由 Lance Martin 撰写的指南“解除智能体治理框架的桎梏（Unhobbling Agent Harnesses）”",
-      "importance_score": 8
+      "category": "AI 综合",
+      "summary": "30多万元的纯电轿车，续航已经开始奔着1100km去了—— 腾势Z9S正式开启预售，共推出三款车型，分别为闪充尊荣型、闪充旗舰型和易三方闪充性能型，预售价31",
+      "importance_score": 9
     },
     {
-      "title": "AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界",
-      "source": "InfoQ",
-      "url": "https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ",
-      "publish_time": "2026-12-20",
-      "category": "AI 技术",
-      "summary": "12 月 18-19 日，由极客邦旗下 InfoQ 中国主办的 AICon 全球人工智能开发与应用大会·北京站精彩落幕 | 来自开发、架构、技术管理和产业一线的 900+ 余位从业者齐聚现场，围绕 AI 进入生产系统后的系统规模、任务效果、",
-      "importance_score": 8
-    },
-    {
-      "title": "从 Harness 到 Loop：阿福 Agent 小队如何处理持续涌入的线上 Badcase",
-      "source": "InfoQ",
-      "url": "https://www.infoq.cn/article/x0Vl4gjL1QQvfMmsVVD3",
-      "publish_time": "2026-12-17",
-      "category": "AI 技术",
-      "summary": "当线上 Agent 开始承接真实业务，badcase 就不再是零散个案，而是每天持续涌入、必须被稳定消化的一类工程问题 | Agent 可以帮忙定位、修改和验证，但发现、分派、关单仍然卡在人手里，单点修复速度提上去了，整体处理时间却没有变 ",
-      "importance_score": 8
-    },
-    {
-      "title": "被大模型折腾了一年，Linux“二号人物”坦言：Al 翻出几十年的旧账，接下来18个月会很难熬",
-      "source": "InfoQ",
-      "url": "https://www.infoq.cn/article/Gc4ii4vamJ46Wq0ozmhI",
+      "title": "参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/518393.html",
       "publish_time": "2026-12-22",
-      "category": "AI 技术",
-      "summary": "今年，先后有两家公司给 Linux 内核安全团队发来邮件 | 巧的是，两家公司声称发现的安全漏洞数量一模一样，都是 100 个 | “我也不知道为什么，他们似乎特别喜欢 100 这个数字",
-      "importance_score": 8
+      "category": "AI 综合",
+      "summary": "com/s/84zo6zSi-7wKJto2d-6YCQ 在背后指挥它的，则是紫东太初刚刚发布并开源的多模态具身基座模型ZDTaichu5",
+      "importance_score": 9
     },
     {
-      "title": "Jeff Dean、吴恩达携75大佬阻击开源“实名制”：奥特曼和 Dario 手里的 AI 更危险",
-      "source": "InfoQ",
-      "url": "https://www.infoq.cn/article/rWxbbIqlkz0vbFX2DBj5",
-      "publish_time": "2026-12-21",
-      "category": "AI 技术",
-      "summary": "就在这两天，硅谷技术圈的这场开源保卫战彻底升级 | 一份由开源情报基金会（Open Intelligence Foundation）发起的公开信在 X 和 Hacker News 上彻夜刷屏 | 最新统计显示，100 位极具影响力的 ...",
-      "importance_score": 8
+      "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/518834.html",
+      "publish_time": "2026-12-22",
+      "category": "AI 综合",
+      "summary": "果然啊，只要大脑好，形态和场景都不是问题…… 靠一颗足够泛化的通用模型大脑，加上一副轻巧灵活的身体—— 如今的小机器人就能把酒店、康养、文旅这些难搞的生活服务场景统统梭哈",
+      "importance_score": 9
     },
     {
-      "title": "终结“写给人看的代码”：Anthropic 开源新语言 Rattle，目标是比 Rust 快 10 倍",
-      "source": "InfoQ",
-      "url": "https://www.infoq.cn/article/JEybc1fjWUhsmVKiNw7Z",
-      "publish_time": "2026-12-21",
-      "category": "AI 技术",
-      "summary": "12 月 17 日，Anthropic 在 GitHub 上悄然开源了一门名为 Rattle 的编程语言（Apache 2",
-      "importance_score": 8
+      "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/518900.html",
+      "publish_time": "2026-12-23",
+      "category": "AI 综合",
+      "summary": "Jay发自 凹非寺 量子位|公众号QbitAI 刚刚，Claude Code团队负责人Boris Cherny，在其最新发布的博客文章中，抛出了这样一个极具现实冲击力的切面 | 随之而来的，是他对整个软件工程行业正在经历的「相变」的终极预判",
+      "importance_score": 9
+    },
+    {
+      "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/518852.html",
+      "publish_time": "2026-12-22",
+      "category": "AI 综合",
+      "summary": "12月22日，Physical AI 基础设施平台公司厘清智能发布 Litchi World 白皮书，介绍其面向机器人训练与评估的多尺度物理仿真平台 | 面对新的材料或交互，开发者可以利用已有机制，也可以由编程智能体参与补充缺失的实现...",
+      "importance_score": 9
+    },
+    {
+      "title": "国产AI音乐年末杀回全球第一！我拿它把AI圈一整年的瓜做成了专辑（doge）",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/518730.html",
+      "publish_time": "2026-12-22",
+      "category": "AI 综合",
+      "summary": "就在刚刚，昆仑万维新一代AI音乐模型Mureka V9 | 在第三方双盲评测平台Artificial Analysis上，人声歌曲Elo评分一口气飙升67分，力压Suno、Google Lyria等一众海内外选手，重登全球第一",
+      "importance_score": 9
+    },
+    {
+      "title": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/518477.html",
+      "publish_time": "2026-12-22",
+      "category": "AI 综合",
+      "summary": "这才短短三天啊，Anthropic怎么能搞出这么多动静",
+      "importance_score": 9
     }
   ]
 }

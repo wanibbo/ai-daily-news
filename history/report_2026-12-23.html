@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 日报简讯 - 2026-12-23</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: linear-gradient(135deg, #1e3a5f 0%, #2d5a87 100%);
+            min-height: 100vh;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+            padding: 10px;
+        }
+        .container { max-width: 1100px; margin: 0 auto; display: flex; gap: 16px; }
+        .main-content { flex: 1; }
+        .sidebar {
+            width: 220px;
+            flex-shrink: 0;
+        }
+        .header-card {
+            background: rgba(255,255,255,0.98);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 14px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            text-align: center;
+        }
+        .header-title {
+            font-size: 26px;
+            font-weight: bold;
+            background: linear-gradient(135deg, #1e3a5f, #2d5a87);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 6px;
+        }
+        .history-card {
+            background: rgba(255,255,255,0.95);
+            border-radius: 12px;
+            padding: 16px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            position: sticky;
+            top: 10px;
+        }
+        .history-title {
+            font-size: 16px;
+            font-weight: bold;
+            color: #1e3a5f;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #e0e7ff;
+        }
+        .history-link {
+            display: block;
+            padding: 8px 12px;
+            margin-bottom: 6px;
+            background: #f8fafc;
+            border-radius: 6px;
+            color: #2d5a87;
+            text-decoration: none;
+            font-size: 13px;
+            transition: all 0.2s;
+        }
+        .history-link:hover {
+            background: #e0e7ff;
+            transform: translateX(4px);
+        }
+        .news-item {
+            background: rgba(255,255,255,0.98);
+            border-radius: 10px;
+            padding: 14px;
+            margin-bottom: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+            display: flex;
+            gap: 14px;
+        }
+        .news-number {
+            background: linear-gradient(135deg, #1e3a5f, #2d5a87);
+            color: white;
+            width: 70px;
+            min-width: 70px;
+            height: 100%;
+            min-height: 120px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 36px;
+            flex-shrink: 0;
+        }
+        .news-content { flex: 1; }
+        .news-title-row {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 8px;
+        }
+        .news-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: #1e293b;
+            line-height: 1.4;
+            flex: 1;
+        }
+        .news-title a { color: #1e3a5f; text-decoration: none; }
+        .news-title a:hover { text-decoration: underline; }
+        .read-more {
+            color: #2d5a87;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 13px;
+            white-space: nowrap;
+        }
+        .news-meta {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 8px;
+            flex-wrap: wrap;
+        }
+        .news-badge { padding: 3px 10px; border-radius: 12px; font-size: 12px; font-weight: 600; }
+        .news-source { background: #e0e7ff; color: #3730a3; padding: 3px 10px; border-radius: 12px; font-size: 12px; font-weight: 500; }
+        .news-time { color: #94a3b8; font-size: 12px; margin-left: auto; }
+        .news-summary {
+            color: #475569;
+            line-height: 1.6;
+            padding: 10px;
+            background: #f8fafc;
+            border-radius: 6px;
+            border-left: 3px solid #3a7ca5;
+            font-size: 14px;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+        }
+        @media (max-width: 900px) {
+            .container { flex-direction: column; }
+            .sidebar { width: 100%; }
+            .history-card { position: static; }
+        }
+        @media (max-width: 640px) {
+            body { padding: 6px; }
+            .header-card { padding: 16px; }
+            .header-title { font-size: 22px; }
+            .news-item { padding: 10px; gap: 10px; }
+            .news-number { width: 55px; min-width: 55px; min-height: 90px; font-size: 28px; }
+            .news-title { font-size: 15px; }
+            .news-title-row { flex-direction: column; }
+            .read-more { margin-top: 6px; }
+            .news-summary { font-size: 13px; }
+            .news-time { width: 100%; margin-top: 4px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="main-content">
+            <div class="header-card">
+                <h1 class="header-title">🤖 AI 日报简讯</h1>
+                <p class="text-slate-600 text-sm">2026-12-23 04:29:55</p>
+            </div>
+            <div id="news-list">
+        <div class="news-item">
+            <div class="news-number">1</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.qbitai.com/2026/12/518892.html" target="_blank">马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞</a></h3>
+                    <a href="https://www.qbitai.com/2026/12/518892.html" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 9</span>
+                    <span class="news-source">量子位</span>
+                    <span class="news-time">📅 2026-12-23</span>
+                </div>
+                <p class="news-summary">北京时间今晨，SpaceX星舰第16次试飞完成历史性突破，人类首次在一次轨道发射任务中实现两级运载火箭完整回收 | 他也直接点明了这一突破对人类迈向多行星文明的意义 | 可重复使用是让生命实现多行星化所需的根本性突破，因为从实际操作角...</p>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <div class="news-number">2</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.infoq.cn/article/iJjwo0ADasjXiAthrzyi" target="_blank">Uber 如何验证智能体技能能否提升效果</a></h3>
+                    <a href="https://www.infoq.cn/article/iJjwo0ADasjXiAthrzyi" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 8</span>
+                    <span class="news-source">InfoQ</span>
+                    <span class="news-time">📅 2026-12-23</span>
+                </div>
+                <p class="news-summary">Uber 工程团队最近分享了他们如何测试某项智能体技能是否真的提升了任务表现：他们在隔离环境中分别运行带技能和不带技能的同一组提示词，然后让评审比较两个输出并选出哪个表现更优，但评审并不知道哪个输出使用了技能 | 由于模型本身会发生变化，他</p>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <div class="news-number">3</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.jiemian.com/article/15479387.html" target="_blank">A股午评：创业板指半日跌超1%，全市场超4500只个股飘绿，空间计算、物理AI、房地产等概念走弱</a></h3>
+                    <a href="https://www.jiemian.com/article/15479387.html" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 8</span>
+                    <span class="news-source">界面新闻</span>
+                    <span class="news-time">📅 2026-12-23</span>
+                </div>
+                <p class="news-summary">12月23日，A股三大指数早盘集体下跌，截至午间收盘，上证指数跌0</p>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <div class="news-number">4</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.qbitai.com/2026/12/518830.html" target="_blank">腾势Z9S预售，迪迪虾也要上车了</a></h3>
+                    <a href="https://www.qbitai.com/2026/12/518830.html" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 9</span>
+                    <span class="news-source">量子位</span>
+                    <span class="news-time">📅 2026-12-22</span>
+                </div>
+                <p class="news-summary">30多万元的纯电轿车，续航已经开始奔着1100km去了—— 腾势Z9S正式开启预售，共推出三款车型，分别为闪充尊荣型、闪充旗舰型和易三方闪充性能型，预售价31</p>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <div class="news-number">5</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.qbitai.com/2026/12/518393.html" target="_blank">参数砍半能力反升！紫东太初开源4B具身新王，一脑多形真机稳了</a></h3>
+                    <a href="https://www.qbitai.com/2026/12/518393.html" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 9</span>
+                    <span class="news-source">量子位</span>
+                    <span class="news-time">📅 2026-12-22</span>
+                </div>
+                <p class="news-summary">com/s/84zo6zSi-7wKJto2d-6YCQ 在背后指挥它的，则是紫东太初刚刚发布并开源的多模态具身基座模型ZDTaichu5</p>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <div class="news-number">6</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.qbitai.com/2026/12/518834.html" target="_blank">模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人</a></h3>
+                    <a href="https://www.qbitai.com/2026/12/518834.html" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 9</span>
+                    <span class="news-source">量子位</span>
+                    <span class="news-time">📅 2026-12-22</span>
+                </div>
+                <p class="news-summary">果然啊，只要大脑好，形态和场景都不是问题…… 靠一颗足够泛化的通用模型大脑，加上一副轻巧灵活的身体—— 如今的小机器人就能把酒店、康养、文旅这些难搞的生活服务场景统统梭哈</p>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <div class="news-number">7</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.qbitai.com/2026/12/518900.html" target="_blank">奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力</a></h3>
+                    <a href="https://www.qbitai.com/2026/12/518900.html" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 9</span>
+                    <span class="news-source">量子位</span>
+                    <span class="news-time">📅 2026-12-23</span>
+                </div>
+                <p class="news-summary">Jay发自 凹非寺 量子位|公众号QbitAI 刚刚，Claude Code团队负责人Boris Cherny，在其最新发布的博客文章中，抛出了这样一个极具现实冲击力的切面 | 随之而来的，是他对整个软件工程行业正在经历的「相变」的终极预判</p>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <div class="news-number">8</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.qbitai.com/2026/12/518852.html" target="_blank">厘清智能发布Litchi World，推动机器人训练环境随任务扩展</a></h3>
+                    <a href="https://www.qbitai.com/2026/12/518852.html" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 9</span>
+                    <span class="news-source">量子位</span>
+                    <span class="news-time">📅 2026-12-22</span>
+                </div>
+                <p class="news-summary">12月22日，Physical AI 基础设施平台公司厘清智能发布 Litchi World 白皮书，介绍其面向机器人训练与评估的多尺度物理仿真平台 | 面对新的材料或交互，开发者可以利用已有机制，也可以由编程智能体参与补充缺失的实现...</p>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <div class="news-number">9</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.qbitai.com/2026/12/518730.html" target="_blank">国产AI音乐年末杀回全球第一！我拿它把AI圈一整年的瓜做成了专辑（doge）</a></h3>
+                    <a href="https://www.qbitai.com/2026/12/518730.html" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 9</span>
+                    <span class="news-source">量子位</span>
+                    <span class="news-time">📅 2026-12-22</span>
+                </div>
+                <p class="news-summary">就在刚刚，昆仑万维新一代AI音乐模型Mureka V9 | 在第三方双盲评测平台Artificial Analysis上，人声歌曲Elo评分一口气飙升67分，力压Suno、Google Lyria等一众海内外选手，重登全球第一</p>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <div class="news-number">10</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.qbitai.com/2026/12/518477.html" target="_blank">Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座</a></h3>
+                    <a href="https://www.qbitai.com/2026/12/518477.html" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 9</span>
+                    <span class="news-source">量子位</span>
+                    <span class="news-time">📅 2026-12-22</span>
+                </div>
+                <p class="news-summary">这才短短三天啊，Anthropic怎么能搞出这么多动静</p>
+            </div>
+        </div>
+        </div>
+            <div class="text-center text-white/70 text-xs mt-8">
+                <p>数据来源于量子位、InfoQ、界面新闻、虎嗅网等主流媒体</p>
+                <p class="mt-1">更新：2026-12-23 04:29:55</p>
+            </div>
+        </div>
+        <div class="sidebar">
+            <div class="history-card">
+                <h2 class="history-title">📁 历史日报</h2>
+                <div class="history-list">
+                    <a href="history/report_2026-12-23.html" class="history-link">📅 2026-12-23</a><a href="history/report_2026-12-22.html" class="history-link">📅 2026-12-22</a><a href="history/report_2026-12-21.html" class="history-link">📅 2026-12-21</a><a href="history/report_2026-12-20.html" class="history-link">📅 2026-12-20</a><a href="history/report_2026-12-19.html" class="history-link">📅 2026-12-19</a><a href="history/report_2026-12-18.html" class="history-link">📅 2026-12-18</a><a href="history/report_2026-12-17.html" class="history-link">📅 2026-12-17</a><a href="history/report_2026-12-16.html" class="history-link">📅 2026-12-16</a><a href="history/report_2026-12-15.html" class="history-link">📅 2026-12-15</a><a href="history/report_2026-12-14.html" class="history-link">📅 2026-12-14</a><a href="history/report_2026-12-13.html" class="history-link">📅 2026-12-13</a><a href="history/report_2026-12-12.html" class="history-link">📅 2026-12-12</a><a href="history/report_2026-12-11.html" class="history-link">📅 2026-12-11</a><a href="history/report_2026-12-10.html" class="history-link">📅 2026-12-10</a><a href="history/report_2026-12-09.html" class="history-link">📅 2026-12-09</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
