@@ -1,15 +1,15 @@
 {
-  "update_time": "2026-12-24T04:36:55.938551",
-  "total_items": 20,
+  "update_time": "2026-12-25T04:16:43.402600",
+  "total_items": 22,
   "top_items": [
     {
-      "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
+      "title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/518892.html",
-      "publish_time": "2026-12-23",
+      "url": "https://www.qbitai.com/2026/12/519330.html",
+      "publish_time": "2026-12-24",
       "category": "AI 综合",
-      "summary": "北京时间今晨，SpaceX星舰第16次试飞完成历史性突破，人类首次在一次轨道发射任务中实现两级运载火箭完整回收 | 他也直接点明了这一突破对人类迈向多行星文明的意义 | 可重复使用是让生命实现多行星化所需的根本性突破，因为从实际操作角...",
-      "importance_score": 9
+      "summary": "此次发布的E8T和E8T Pro同步开启预售，国补后到手价分别为12999元起和14999元起 | 0、信芯AI画质芯片H7、真彩黑曜屏首次同步升级，带来HDR色彩更饱满、暗场色彩更分明、动态色彩更精准三大突破 | 与此同时，专业影游...",
+      "importance_score": 10
     },
     {
       "title": "Anthropic，吃完了开源的饭，开始掀桌子",
@@ -21,21 +21,21 @@
       "importance_score": 8
     },
     {
-      "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/518985.html",
-      "publish_time": "2026-12-23",
-      "category": "AI 综合",
-      "summary": "提到仿真，就绕不开英伟达、Google DeepMind和Disney Research共同开发的开源物理仿真引擎Newton",
-      "importance_score": 9
+      "title": "A股午评：创业板指半日跌1.52%，全市场超4600只个股飘绿，智能音箱、短剧、物理AI等概念走弱",
+      "source": "界面新闻",
+      "url": "https://www.jiemian.com/article/15488433.html",
+      "publish_time": "2026-12-25",
+      "category": "AI 产业",
+      "summary": "12月25日，A股三大指数早盘集体下跌，截至午间收盘，上证指数跌0",
+      "importance_score": 8
     },
     {
-      "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
+      "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/519021.html",
+      "url": "https://www.qbitai.com/2026/12/518892.html",
       "publish_time": "2026-12-23",
       "category": "AI 综合",
-      "summary": "程浅 发自 凹非寺量子位 | 公众号QbitAI 论对AI的认知，顶级一人公司，已经排在了互联网大厂前面 | AI公司 ＞ 顶级VC ＞ 顶级OPC（一人公司）＞ 互联网公司 ＞ 软件公司 ＞＞＞ 传统企业 | 而对于排在末尾、又占据了绝大",
+      "summary": "北京时间今晨，SpaceX星舰第16次试飞完成历史性突破，人类首次在一次轨道发射任务中实现两级运载火箭完整回收 | 他也直接点明了这一突破对人类迈向多行星文明的意义 | 可重复使用是让生命实现多行星化所需的根本性突破，因为从实际操作角...",
       "importance_score": 9
     },
     {
@@ -48,30 +48,21 @@
       "importance_score": 9
     },
     {
-      "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
+      "title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/519046.html",
-      "publish_time": "2026-12-23",
+      "url": "https://www.qbitai.com/2026/12/519324.html",
+      "publish_time": "2026-12-24",
       "category": "AI 综合",
-      "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向 | 科研需要从海量候选中识别值得验证的问题，算力基础设施要衡量系统效率与单位成本，具身智能要证明自己能在真实环境中稳定工作，企业则更加关注AI能否改善专业流程、带来可衡量的业务回报",
+      "summary": "分子之心正式发布技术白皮书，自研结构预测模型MMFold的成绩同时披露： 在FoldBench基准全部172个抗体-抗原界面上，首选预测（Top-1）的成功率达到了82",
       "importance_score": 9
     },
     {
-      "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+      "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/519073.html",
-      "publish_time": "2026-12-23",
+      "url": "https://www.qbitai.com/2026/12/519354.html",
+      "publish_time": "2026-12-25",
       "category": "AI 综合",
-      "summary": "来自百度百舸团队及高校、开源社区与产业一线的嘉宾围绕数据基座、统一训练框架、算力与仿真优化及端边云推理架构展开交流，探讨面向物理AI规模化落地的基础设施实践 | 依托百舸多模态数据湖，实现数据资产的可检索、可复现、可复用；依托百舸工作...",
-      "importance_score": 9
-    },
-    {
-      "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/519067.html",
-      "publish_time": "2026-12-23",
-      "category": "AI 综合",
-      "summary": "12 月 23 日，历经这条长期技术主线的沉淀，物原科技正式发布通用物理基础模型 TensorAxiom，把“物理直觉能不能被预训练”从一个猜想做成了可验证的 Scaling Law",
+      "summary": "这个时代还是太魔幻，谁成想有朝一日还能追上追AI的恋综的啊",
       "importance_score": 9
     },
     {
@@ -90,6 +81,15 @@
       "publish_time": "2026-12-22",
       "category": "AI 综合",
       "summary": "这才短短三天啊，Anthropic怎么能搞出这么多动静",
+      "importance_score": 9
+    },
+    {
+      "title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/519374.html",
+      "publish_time": "2026-12-25",
+      "category": "AI 综合",
+      "summary": "Jay发自 凹非寺 量子位|公众号QbitAI 如果你Vibe Coding不用豆包输入法，那我不要跟你说话 | 豆包输入法这更新频率可以啊，好久没用，这次重新下回来，感觉好使了不少 | 之所以这么说，是因为有一次我在口喷提示词时突然发现—",
       "importance_score": 9
     }
   ]
