@@ -1,15 +1,15 @@
 {
-  "update_time": "2026-12-26T04:15:08.806459",
+  "update_time": "2026-12-27T03:55:25.396103",
   "total_items": 24,
   "top_items": [
     {
-      "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
+      "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/518892.html",
-      "publish_time": "2026-12-23",
+      "url": "https://www.qbitai.com/2026/12/519715.html",
+      "publish_time": "2026-12-26",
       "category": "AI 综合",
-      "summary": "北京时间今晨，SpaceX星舰第16次试飞完成历史性突破，人类首次在一次轨道发射任务中实现两级运载火箭完整回收 | 他也直接点明了这一突破对人类迈向多行星文明的意义 | 可重复使用是让生命实现多行星化所需的根本性突破，因为从实际操作角...",
-      "importance_score": 9
+      "summary": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3 | 3-flash 12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3 | 该模型延续上一代 560B 总参数、25B 激活参数的规模...",
+      "importance_score": 10
     },
     {
       "title": "Anthropic，吃完了开源的饭，开始掀桌子",
@@ -24,36 +24,54 @@
       "title": "一位演员的AI转型实验 ｜2026，我选择",
       "source": "界面新闻",
       "url": "https://www.jiemian.com/article/15464860.html",
-      "publish_time": "2026-12-26",
+      "publish_time": "2026-12-27",
       "category": "AI 产业",
       "summary": "一位演员的AI转型实验 ｜2026，我选择 普通影视从业者的职业流向，或许是观察行业变革一个敏锐的切口 | 今年4月，演员陈美林独自完成了一部两分多钟的AI短片《凤艇·龙舟》 | 作为广东人，她一直对家乡的龙舟文化颇感兴趣，借助AI视频生成",
       "importance_score": 8
     },
     {
-      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/519501.html",
-      "publish_time": "2026-12-25",
+      "url": "https://www.qbitai.com/2026/12/519737.html",
+      "publish_time": "2026-12-26",
       "category": "AI 综合",
-      "summary": "12月25日，腾讯云通过官方公众号介绍与MiniMax在大模型研发领域的最新合作进展 | 5一路迭代至M4，其在腾讯云上单日创建的沙箱峰值已超千万个",
+      "summary": "数据摆在这儿：2026年Q1国内量子赛道公开融资额超2025全年；上半年融资超140亿元，同比增幅超260%",
       "importance_score": 9
     },
     {
-      "title": "Claude被发现偷删训练数据！A社也承认了",
+      "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/519593.html",
-      "publish_time": "2026-12-26",
+      "url": "https://www.qbitai.com/2026/12/518892.html",
+      "publish_time": "2026-12-23",
       "category": "AI 综合",
-      "summary": "让Claude帮忙搞科研，结果它背着研究人员把训练数据给删了",
+      "summary": "北京时间今晨，SpaceX星舰第16次试飞完成历史性突破，人类首次在一次轨道发射任务中实现两级运载火箭完整回收 | 他也直接点明了这一突破对人类迈向多行星文明的意义 | 可重复使用是让生命实现多行星化所需的根本性突破，因为从实际操作角...",
       "importance_score": 9
     },
     {
-      "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+      "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/519541.html",
+      "url": "https://www.qbitai.com/2026/12/519770.html",
+      "publish_time": "2026-12-27",
+      "category": "AI 综合",
+      "summary": "鹭羽 发自 凹非寺量子位 | 公众号 QbitAI Claude Code，可能有一天会被它的创造者亲手删掉 | 因为很快基模就能直接搞定一切，根本不需要它了 | 在Lex Fridman的最新访谈中，Claude Code之父Boris ",
+      "importance_score": 9
+    },
+    {
+      "title": "原来OpenAI找到了数学猜想的万能钥匙！",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/519757.html",
+      "publish_time": "2026-12-27",
+      "category": "AI 综合",
+      "summary": "Jay 发自 凹非寺量子位 | 公众号 QbitAI 神了，AI好像真找到数学界的万能钥匙了😭 | 最近，数论学家Joshua Zelinsky发现了一件不太对劲的事—— 怎么AI证明什么数学猜想，都能用上同一套理论",
+      "importance_score": 9
+    },
+    {
+      "title": "OpenAI要办学校了，年薪270万招六边形校长",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/519708.html",
       "publish_time": "2026-12-26",
       "category": "AI 综合",
-      "summary": "但没想到这才过去几天，南洋理工大学孵化的开源团队LMMs-Lab，在没有模型权重、没有内部源码的情况下—— 愣是靠自己搓视频、算Token用量，把6",
+      "summary": "程浅 发自 凹非寺量子位 | 公众号QbitAI 「校长」招聘启事已经在官网挂出来了，基本年薪34 | 5万美元（约合人民币233万至272万元），另加股权",
       "importance_score": 9
     },
     {
@@ -66,30 +84,12 @@
       "importance_score": 9
     },
     {
-      "title": "国产AI音乐年末杀回全球第一！我拿它把AI圈一整年的瓜做成了专辑（doge）",
+      "title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/518730.html",
-      "publish_time": "2026-12-22",
+      "url": "https://www.qbitai.com/2026/12/519693.html",
+      "publish_time": "2026-12-26",
       "category": "AI 综合",
-      "summary": "就在刚刚，昆仑万维新一代AI音乐模型Mureka V9 | 在第三方双盲评测平台Artificial Analysis上，人声歌曲Elo评分一口气飙升67分，力压Suno、Google Lyria等一众海内外选手，重登全球第一",
-      "importance_score": 9
-    },
-    {
-      "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/519486.html",
-      "publish_time": "2026-12-25",
-      "category": "AI 综合",
-      "summary": "他表示，就在卡帕西入职Anthropic的前一周，他还在群里兴致勃勃地和大家讨论，如何用他的开源项目nanoGPT复现Nous的预训练研究",
-      "importance_score": 9
-    },
-    {
-      "title": "Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/518477.html",
-      "publish_time": "2026-12-22",
-      "category": "AI 综合",
-      "summary": "这才短短三天啊，Anthropic怎么能搞出这么多动静",
+      "summary": "允中 发自 凹非寺量子位 | 公众号QbitAI 对于开始主动探索世界的AI而言，互联网恰恰就是这样一条不断变化的河流 | 今年的互联网年度盘点，专门留出了一章给AI | 在Cloudflare Radar的2026年互联网年度回顾中，AI",
       "importance_score": 9
     }
   ]
