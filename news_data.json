@@ -1,14 +1,14 @@
 {
-  "update_time": "2026-12-27T03:55:25.396103",
-  "total_items": 24,
+  "update_time": "2026-12-28T04:21:43.384075",
+  "total_items": 25,
   "top_items": [
     {
-      "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+      "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/519715.html",
-      "publish_time": "2026-12-26",
+      "url": "https://www.qbitai.com/2026/12/519893.html",
+      "publish_time": "2026-12-28",
       "category": "AI 综合",
-      "summary": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3 | 3-flash 12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3 | 该模型延续上一代 560B 总参数、25B 激活参数的规模...",
+      "summary": "针对这一事件，360依托“仪天阵”、“破阵子”等AI安全能力，完成攻击识别和自动化追踪，追踪到攻击者后台平台，首次系统还原AI“打金”攻击的完整链路，并发布面向金融机构的专项AI安全解决方案",
       "importance_score": 10
     },
     {
@@ -24,19 +24,10 @@
       "title": "一位演员的AI转型实验 ｜2026，我选择",
       "source": "界面新闻",
       "url": "https://www.jiemian.com/article/15464860.html",
-      "publish_time": "2026-12-27",
+      "publish_time": "2026-12-28",
       "category": "AI 产业",
       "summary": "一位演员的AI转型实验 ｜2026，我选择 普通影视从业者的职业流向，或许是观察行业变革一个敏锐的切口 | 今年4月，演员陈美林独自完成了一部两分多钟的AI短片《凤艇·龙舟》 | 作为广东人，她一直对家乡的龙舟文化颇感兴趣，借助AI视频生成",
       "importance_score": 8
-    },
-    {
-      "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/519737.html",
-      "publish_time": "2026-12-26",
-      "category": "AI 综合",
-      "summary": "数据摆在这儿：2026年Q1国内量子赛道公开融资额超2025全年；上半年融资超140亿元，同比增幅超260%",
-      "importance_score": 9
     },
     {
       "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
@@ -66,15 +57,6 @@
       "importance_score": 9
     },
     {
-      "title": "OpenAI要办学校了，年薪270万招六边形校长",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/519708.html",
-      "publish_time": "2026-12-26",
-      "category": "AI 综合",
-      "summary": "程浅 发自 凹非寺量子位 | 公众号QbitAI 「校长」招聘启事已经在官网挂出来了，基本年薪34 | 5万美元（约合人民币233万至272万元），另加股权",
-      "importance_score": 9
-    },
-    {
       "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
       "source": "量子位",
       "url": "https://www.qbitai.com/2026/12/519077.html",
@@ -84,12 +66,30 @@
       "importance_score": 9
     },
     {
-      "title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
+      "title": "谷歌70条AI使用技巧火了！有人靠一招年省2800元",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/519693.html",
-      "publish_time": "2026-12-26",
+      "url": "https://www.qbitai.com/2026/12/519825.html",
+      "publish_time": "2026-12-27",
       "category": "AI 综合",
-      "summary": "允中 发自 凹非寺量子位 | 公众号QbitAI 对于开始主动探索世界的AI而言，互联网恰恰就是这样一条不断变化的河流 | 今年的互联网年度盘点，专门留出了一章给AI | 在Cloudflare Radar的2026年互联网年度回顾中，AI",
+      "summary": "尤其是那些每逢新模型发布，就忍不住掏钱开个会员尝尝鲜的朋友（说谁呢🫢）",
+      "importance_score": 9
+    },
+    {
+      "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/519889.html",
+      "publish_time": "2026-12-28",
+      "category": "AI 综合",
+      "summary": "腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果 | 今年，企业用AI，多少有点陷入了一种矛盾的心态",
+      "importance_score": 9
+    },
+    {
+      "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/519778.html",
+      "publish_time": "2026-12-27",
+      "category": "AI 综合",
+      "summary": "在最考验长程规划与直觉的围棋挑战中，它迭代出的仅约2000行C++纯代码自弈程序，在完全不消耗token的情况下，对弈开源引擎Pachi胜率高达75%",
       "importance_score": 9
     }
   ]
