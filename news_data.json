@@ -1,6 +1,6 @@
 {
-  "update_time": "2026-12-29T05:39:25.238479",
-  "total_items": 20,
+  "update_time": "2026-12-30T04:39:40.466291",
+  "total_items": 17,
   "top_items": [
     {
       "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
@@ -12,12 +12,12 @@
       "importance_score": 9
     },
     {
-      "title": "Anthropic，吃完了开源的饭，开始掀桌子",
+      "title": "从问数到自建 Agent，出海企业正在把主动权还给业务一线",
       "source": "InfoQ",
-      "url": "https://www.infoq.cn/article/b7GIPYQW8Sf9I3szHBhA",
-      "publish_time": "2026-12-21",
+      "url": "https://www.infoq.cn/article/JxP3MAsGwU3ZaOvSpvGg",
+      "publish_time": "2026-12-29",
       "category": "AI 技术",
-      "summary": "12 月下旬，Anthropic 正在经历自成立以来最严峻的信任风暴 | 导火索是两天之内接连引爆的两起事件：先是 12 月 18 日，Anthropic 宣布自下一代 Claude Opus 起，全面拦截外部用户的大模型预训练研究，唯独自",
+      "summary": "这一变化在德勤中国等机构发布的《2026 年中国企业全球化报告》中有所体现",
       "importance_score": 8
     },
     {
@@ -39,24 +39,6 @@
       "importance_score": 9
     },
     {
-      "title": "国产算力筑基低空经济：太初元碁助力三大低空技术成果在深发布",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/519961.html",
-      "publish_time": "2026-12-28",
-      "category": "AI 综合",
-      "summary": "12 月 27 日，低空经济技术成果与应用发布会在深圳市南山区举行 | 浙江太初集成电路股份有限公司（又称“太初元碁”）联合深圳哈深智新科技有限公司、北京全球气象导航技术有限公司，集中发布低空安全航图、城市微气象、低空智能体三项成果及...",
-      "importance_score": 9
-    },
-    {
-      "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
-      "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/519945.html",
-      "publish_time": "2026-12-28",
-      "category": "AI 综合",
-      "summary": "就在刚刚，Google DeepMind发布公告，宣布对旗下两款最新模型Gemini 4 Carbon和Neon实施新的安全限制",
-      "importance_score": 9
-    },
-    {
       "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
       "source": "量子位",
       "url": "https://www.qbitai.com/2026/12/520014.html",
@@ -66,12 +48,21 @@
       "importance_score": 9
     },
     {
-      "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+      "title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/519778.html",
-      "publish_time": "2026-12-27",
+      "url": "https://www.qbitai.com/2026/12/520070.html",
+      "publish_time": "2026-12-29",
       "category": "AI 综合",
-      "summary": "在最考验长程规划与直觉的围棋挑战中，它迭代出的仅约2000行C++纯代码自弈程序，在完全不消耗token的情况下，对弈开源引擎Pachi胜率高达75%",
+      "summary": "12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会 12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会 | 不能再把AI攻击简单理解为帮助黑客寻找漏洞，目前攻击智能体已经具备从规划方...",
+      "importance_score": 9
+    },
+    {
+      "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/520025.html",
+      "publish_time": "2026-12-29",
+      "category": "AI 综合",
+      "summary": "ai正式开源旗下旗舰视频生成模型MAGI-2，向全球开发者开放基础模型权重及推理代码 | ai正式发布MAGI-2，集全模态参考、原生音画同步生成以及精准的多镜头调度于一身 | 开源首日，MAGI-2即获得国内外多个主流开源社区及十余...",
       "importance_score": 9
     },
     {
@@ -84,12 +75,21 @@
       "importance_score": 9
     },
     {
-      "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
+      "title": "OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码",
       "source": "量子位",
-      "url": "https://www.qbitai.com/2026/12/519999.html",
+      "url": "https://www.qbitai.com/2026/12/520043.html",
       "publish_time": "2026-12-29",
       "category": "AI 综合",
-      "summary": "今天，机器科学正式发布Dodopod咚咚包，一个面向所有人的机器人技能创作平台",
+      "summary": "大圣诞的，OpenAI副总裁、消费级硬件负责人、早期机器人研究负责人Peter Welinder还不忘上网扔炸弹： 我没想到，我们最终会通过把机器人工程师的工作自动化，来实现通用机器人",
+      "importance_score": 9
+    },
+    {
+      "title": "A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/520049.html",
+      "publish_time": "2026-12-29",
+      "category": "AI 综合",
+      "summary": "听雨 发自 凹非寺 量子位|公众号QbitAI 免费拿走顶尖学者的开源软件搞出新发现、反手抢注专利，却把原作者最基础的科研提问直接封禁… 这出「过河拆桥」的戏码，又双叒一次在Anthropic上演了 | 这回被A社惹毛的，还是一位参与了诺奖",
       "importance_score": 9
     }
   ]
