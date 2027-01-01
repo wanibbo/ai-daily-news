@@ -1,0 +1,97 @@
+{
+  "date": "2027-01-01",
+  "update_time": "2027-01-01T04:59:53.693378",
+  "total_items": 10,
+  "top_items": [
+    {
+      "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/520409.html",
+      "publish_time": "2026-12-31",
+      "category": "AI 综合",
+      "summary": "程浅 发自 凹非寺量子位 | 公众号QbitAI 「我们真是一群弱智",
+      "importance_score": 9
+    },
+    {
+      "title": "2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！",
+      "source": "InfoQ",
+      "url": "https://www.infoq.cn/article/vNw7VdFXOToJl4x4F4GP",
+      "publish_time": "2026-12-31",
+      "category": "AI 技术",
+      "summary": "早在 2025 年 4 月，前 OpenAI 研究员 Daniel Kokotajlo 和四位合作者发布了一份名为《AI 2027》的报告",
+      "importance_score": 8
+    },
+    {
+      "title": "【出海头条】AI加入战场后，中国公司如何在海外续写短剧故事？",
+      "source": "界面新闻",
+      "url": "https://www.jiemian.com/article/15505872.html",
+      "publish_time": "2027-01-01",
+      "category": "AI 产业",
+      "summary": "0的发布——在这之后，中文在线坚定了要追赶AI短剧产能的目标 | 一些中国团队在海外推出短剧平台，更多团队在国内拍摄外语短剧，再将内容输送到海外",
+      "importance_score": 8
+    },
+    {
+      "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/520317.html",
+      "publish_time": "2026-12-31",
+      "category": "AI 综合",
+      "summary": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资 近日，Manifold AI流形空间宣布完成超3 亿元A1轮融资",
+      "importance_score": 9
+    },
+    {
+      "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/519770.html",
+      "publish_time": "2026-12-27",
+      "category": "AI 综合",
+      "summary": "鹭羽 发自 凹非寺量子位 | 公众号 QbitAI Claude Code，可能有一天会被它的创造者亲手删掉 | 因为很快基模就能直接搞定一切，根本不需要它了 | 在Lex Fridman的最新访谈中，Claude Code之父Boris ",
+      "importance_score": 9
+    },
+    {
+      "title": "这年头具身大模型的就业面，属实有点广了啊…",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/520408.html",
+      "publish_time": "2026-12-31",
+      "category": "AI 综合",
+      "summary": "谁成想，具身大模型的泛化，还包含这么一层意思啊—— 既能适配不同形态的机器人，连机器人是哪家厂商造的，都可以不挑",
+      "importance_score": 9
+    },
+    {
+      "title": "清华三兄弟：Skydive还需要更本质的创新",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/520348.html",
+      "publish_time": "2026-12-31",
+      "category": "AI 综合",
+      "summary": "OpenAI Skydive的发布，让搞具身的朋友先坐不住了 | 他们真正瞄准的，是OpenAI及各大模型厂商在视觉理解上的刚需上游—— 今天，他们创办的晰见科技正式推出时空稀疏视觉大模型XeeAGI-Vision",
+      "importance_score": 9
+    },
+    {
+      "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/520243.html",
+      "publish_time": "2026-12-30",
+      "category": "AI 综合",
+      "summary": "3 Astra、Skydive、GPT-Ada接连亮相，通用大模型看着实时视频流就能指挥双臂机器人旋开药瓶、用钥匙开锁……不少押注专用小模型的具身团队坐不住了，纷纷重新审视手头的技术路线",
+      "importance_score": 9
+    },
+    {
+      "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/520322.html",
+      "publish_time": "2026-12-31",
+      "category": "AI 综合",
+      "summary": "衡宇 发自 凹非寺量子位 | 公众号 QbitAI 现在小年轻们评测AI能力的姿势，真是又野又下饭 | 让全球顶尖AI通通化身奸商来玩《和珅造桥》，这你不炸了吗",
+      "importance_score": 9
+    },
+    {
+      "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+      "source": "量子位",
+      "url": "https://www.qbitai.com/2026/12/520392.html",
+      "publish_time": "2026-12-31",
+      "category": "AI 综合",
+      "summary": "据国家广电总局数据显示，今年前10个月，全国上线微短剧近55万部，是去年全年的近17倍，其中AI剧占比超过94%，平均每分钟就有一部以上的AI短剧问世",
+      "importance_score": 9
+    }
+  ]
+}
