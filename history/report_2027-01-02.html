@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 日报简讯 - 2027-01-02</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: linear-gradient(135deg, #1e3a5f 0%, #2d5a87 100%);
+            min-height: 100vh;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+            padding: 10px;
+        }
+        .container { max-width: 1100px; margin: 0 auto; display: flex; gap: 16px; }
+        .main-content { flex: 1; }
+        .sidebar {
+            width: 220px;
+            flex-shrink: 0;
+        }
+        .header-card {
+            background: rgba(255,255,255,0.98);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 14px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            text-align: center;
+        }
+        .header-title {
+            font-size: 26px;
+            font-weight: bold;
+            background: linear-gradient(135deg, #1e3a5f, #2d5a87);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 6px;
+        }
+        .history-card {
+            background: rgba(255,255,255,0.95);
+            border-radius: 12px;
+            padding: 16px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            position: sticky;
+            top: 10px;
+        }
+        .history-title {
+            font-size: 16px;
+            font-weight: bold;
+            color: #1e3a5f;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #e0e7ff;
+        }
+        .history-link {
+            display: block;
+            padding: 8px 12px;
+            margin-bottom: 6px;
+            background: #f8fafc;
+            border-radius: 6px;
+            color: #2d5a87;
+            text-decoration: none;
+            font-size: 13px;
+            transition: all 0.2s;
+        }
+        .history-link:hover {
+            background: #e0e7ff;
+            transform: translateX(4px);
+        }
+        .news-item {
+            background: rgba(255,255,255,0.98);
+            border-radius: 10px;
+            padding: 14px;
+            margin-bottom: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+            display: flex;
+            gap: 14px;
+        }
+        .news-number {
+            background: linear-gradient(135deg, #1e3a5f, #2d5a87);
+            color: white;
+            width: 70px;
+            min-width: 70px;
+            height: 100%;
+            min-height: 120px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 36px;
+            flex-shrink: 0;
+        }
+        .news-content { flex: 1; }
+        .news-title-row {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 8px;
+        }
+        .news-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: #1e293b;
+            line-height: 1.4;
+            flex: 1;
+        }
+        .news-title a { color: #1e3a5f; text-decoration: none; }
+        .news-title a:hover { text-decoration: underline; }
+        .read-more {
+            color: #2d5a87;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 13px;
+            white-space: nowrap;
+        }
+        .news-meta {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 8px;
+            flex-wrap: wrap;
+        }
+        .news-badge { padding: 3px 10px; border-radius: 12px; font-size: 12px; font-weight: 600; }
+        .news-source { background: #e0e7ff; color: #3730a3; padding: 3px 10px; border-radius: 12px; font-size: 12px; font-weight: 500; }
+        .news-time { color: #94a3b8; font-size: 12px; margin-left: auto; }
+        .news-summary {
+            color: #475569;
+            line-height: 1.6;
+            padding: 10px;
+            background: #f8fafc;
+            border-radius: 6px;
+            border-left: 3px solid #3a7ca5;
+            font-size: 14px;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+        }
+        @media (max-width: 900px) {
+            .container { flex-direction: column; }
+            .sidebar { width: 100%; }
+            .history-card { position: static; }
+        }
+        @media (max-width: 640px) {
+            body { padding: 6px; }
+            .header-card { padding: 16px; }
+            .header-title { font-size: 22px; }
+            .news-item { padding: 10px; gap: 10px; }
+            .news-number { width: 55px; min-width: 55px; min-height: 90px; font-size: 28px; }
+            .news-title { font-size: 15px; }
+            .news-title-row { flex-direction: column; }
+            .read-more { margin-top: 6px; }
+            .news-summary { font-size: 13px; }
+            .news-time { width: 100%; margin-top: 4px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="main-content">
+            <div class="header-card">
+                <h1 class="header-title">🤖 AI 日报简讯</h1>
+                <p class="text-slate-600 text-sm">2027-01-02 04:33:41</p>
+            </div>
+            <div id="news-list">
+        <div class="news-item">
+            <div class="news-number">1</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.qbitai.com/2026/12/520409.html" target="_blank">亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞</a></h3>
+                    <a href="https://www.qbitai.com/2026/12/520409.html" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 9</span>
+                    <span class="news-source">量子位</span>
+                    <span class="news-time">📅 2026-12-31</span>
+                </div>
+                <p class="news-summary">程浅 发自 凹非寺量子位 | 公众号QbitAI 「我们真是一群弱智</p>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <div class="news-number">2</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.infoq.cn/article/6lJ1DQD6AAVZlWpoCf6S" target="_blank">AI 系统测试：新场景下的同源技术</a></h3>
+                    <a href="https://www.infoq.cn/article/6lJ1DQD6AAVZlWpoCf6S" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 8</span>
+                    <span class="news-source">InfoQ</span>
+                    <span class="news-time">📅 2027-01-02</span>
+                </div>
+                <p class="news-summary">他建议团队从单次执行的“通过/失败”判定转向统计阈值判定，借助大规模评估实现模型漂移监控，并且测试完整的系统，而不只是模型本身</p>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <div class="news-number">3</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.jiemian.com/article/15505872.html" target="_blank">【出海头条】AI加入战场后，中国公司如何在海外续写短剧故事？</a></h3>
+                    <a href="https://www.jiemian.com/article/15505872.html" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 8</span>
+                    <span class="news-source">界面新闻</span>
+                    <span class="news-time">📅 2027-01-02</span>
+                </div>
+                <p class="news-summary">0的发布——在这之后，中文在线坚定了要追赶AI短剧产能的目标 | 一些中国团队在海外推出短剧平台，更多团队在国内拍摄外语短剧，再将内容输送到海外</p>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <div class="news-number">4</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.qbitai.com/2026/12/520317.html" target="_blank">Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」</a></h3>
+                    <a href="https://www.qbitai.com/2026/12/520317.html" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 9</span>
+                    <span class="news-source">量子位</span>
+                    <span class="news-time">📅 2026-12-31</span>
+                </div>
+                <p class="news-summary">Manifold AI流形空间宣布完成超 3 亿元 A1轮融资 近日，Manifold AI流形空间宣布完成超3 亿元A1轮融资</p>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <div class="news-number">5</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.qbitai.com/2026/12/519770.html" target="_blank">暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness</a></h3>
+                    <a href="https://www.qbitai.com/2026/12/519770.html" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 9</span>
+                    <span class="news-source">量子位</span>
+                    <span class="news-time">📅 2026-12-27</span>
+                </div>
+                <p class="news-summary">鹭羽 发自 凹非寺量子位 | 公众号 QbitAI Claude Code，可能有一天会被它的创造者亲手删掉 | 因为很快基模就能直接搞定一切，根本不需要它了 | 在Lex Fridman的最新访谈中，Claude Code之父Boris </p>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <div class="news-number">6</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.qbitai.com/2026/12/520408.html" target="_blank">这年头具身大模型的就业面，属实有点广了啊…</a></h3>
+                    <a href="https://www.qbitai.com/2026/12/520408.html" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 9</span>
+                    <span class="news-source">量子位</span>
+                    <span class="news-time">📅 2026-12-31</span>
+                </div>
+                <p class="news-summary">谁成想，具身大模型的泛化，还包含这么一层意思啊—— 既能适配不同形态的机器人，连机器人是哪家厂商造的，都可以不挑</p>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <div class="news-number">7</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.qbitai.com/2026/12/520348.html" target="_blank">清华三兄弟：Skydive还需要更本质的创新</a></h3>
+                    <a href="https://www.qbitai.com/2026/12/520348.html" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 9</span>
+                    <span class="news-source">量子位</span>
+                    <span class="news-time">📅 2026-12-31</span>
+                </div>
+                <p class="news-summary">OpenAI Skydive的发布，让搞具身的朋友先坐不住了 | 他们真正瞄准的，是OpenAI及各大模型厂商在视觉理解上的刚需上游—— 今天，他们创办的晰见科技正式推出时空稀疏视觉大模型XeeAGI-Vision</p>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <div class="news-number">8</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.qbitai.com/2026/12/520243.html" target="_blank">这款空间相机抢先打入硅谷供应链，数据荒有解了！</a></h3>
+                    <a href="https://www.qbitai.com/2026/12/520243.html" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 9</span>
+                    <span class="news-source">量子位</span>
+                    <span class="news-time">📅 2026-12-30</span>
+                </div>
+                <p class="news-summary">3 Astra、Skydive、GPT-Ada接连亮相，通用大模型看着实时视频流就能指挥双臂机器人旋开药瓶、用钥匙开锁……不少押注专用小模型的具身团队坐不住了，纷纷重新审视手头的技术路线</p>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <div class="news-number">9</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.qbitai.com/2026/12/520322.html" target="_blank">全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！</a></h3>
+                    <a href="https://www.qbitai.com/2026/12/520322.html" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 9</span>
+                    <span class="news-source">量子位</span>
+                    <span class="news-time">📅 2026-12-31</span>
+                </div>
+                <p class="news-summary">衡宇 发自 凹非寺量子位 | 公众号 QbitAI 现在小年轻们评测AI能力的姿势，真是又野又下饭 | 让全球顶尖AI通通化身奸商来玩《和珅造桥》，这你不炸了吗</p>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <div class="news-number">10</div>
+            <div class="news-content">
+                <div class="news-title-row">
+                    <h3 class="news-title"><a href="https://www.qbitai.com/2026/12/520392.html" target="_blank">马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗</a></h3>
+                    <a href="https://www.qbitai.com/2026/12/520392.html" target="_blank" class="read-more">阅读原文 →</a>
+                </div>
+                <div class="news-meta">
+                    <span class="news-badge bg-red-100 text-red-700">🔥 9</span>
+                    <span class="news-source">量子位</span>
+                    <span class="news-time">📅 2026-12-31</span>
+                </div>
+                <p class="news-summary">据国家广电总局数据显示，今年前10个月，全国上线微短剧近55万部，是去年全年的近17倍，其中AI剧占比超过94%，平均每分钟就有一部以上的AI短剧问世</p>
+            </div>
+        </div>
+        </div>
+            <div class="text-center text-white/70 text-xs mt-8">
+                <p>数据来源于量子位、InfoQ、界面新闻、虎嗅网等主流媒体</p>
+                <p class="mt-1">更新：2027-01-02 04:33:41</p>
+            </div>
+        </div>
+        <div class="sidebar">
+            <div class="history-card">
+                <h2 class="history-title">📁 历史日报</h2>
+                <div class="history-list">
+                    <a href="history/report_2027-01-02.html" class="history-link">📅 2027-01-02</a><a href="history/report_2027-01-01.html" class="history-link">📅 2027-01-01</a><a href="history/report_2026-12-31.html" class="history-link">📅 2026-12-31</a><a href="history/report_2026-12-30.html" class="history-link">📅 2026-12-30</a><a href="history/report_2026-12-29.html" class="history-link">📅 2026-12-29</a><a href="history/report_2026-12-28.html" class="history-link">📅 2026-12-28</a><a href="history/report_2026-12-27.html" class="history-link">📅 2026-12-27</a><a href="history/report_2026-12-26.html" class="history-link">📅 2026-12-26</a><a href="history/report_2026-12-25.html" class="history-link">📅 2026-12-25</a><a href="history/report_2026-12-24.html" class="history-link">📅 2026-12-24</a><a href="history/report_2026-12-23.html" class="history-link">📅 2026-12-23</a><a href="history/report_2026-12-22.html" class="history-link">📅 2026-12-22</a><a href="history/report_2026-12-21.html" class="history-link">📅 2026-12-21</a><a href="history/report_2026-12-20.html" class="history-link">📅 2026-12-20</a><a href="history/report_2026-12-19.html" class="history-link">📅 2026-12-19</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,6 +1,6 @@
 {
-  "update_time": "2027-01-01T04:59:53.680528",
-  "total_items": 24,
+  "update_time": "2027-01-02T04:33:41.524692",
+  "total_items": 25,
   "top_items": [
     {
       "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
@@ -12,19 +12,19 @@
       "importance_score": 9
     },
     {
-      "title": "2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！",
+      "title": "AI 系统测试：新场景下的同源技术",
       "source": "InfoQ",
-      "url": "https://www.infoq.cn/article/vNw7VdFXOToJl4x4F4GP",
-      "publish_time": "2026-12-31",
+      "url": "https://www.infoq.cn/article/6lJ1DQD6AAVZlWpoCf6S",
+      "publish_time": "2027-01-02",
       "category": "AI 技术",
-      "summary": "早在 2025 年 4 月，前 OpenAI 研究员 Daniel Kokotajlo 和四位合作者发布了一份名为《AI 2027》的报告",
+      "summary": "他建议团队从单次执行的“通过/失败”判定转向统计阈值判定，借助大规模评估实现模型漂移监控，并且测试完整的系统，而不只是模型本身",
       "importance_score": 8
     },
     {
       "title": "【出海头条】AI加入战场后，中国公司如何在海外续写短剧故事？",
       "source": "界面新闻",
       "url": "https://www.jiemian.com/article/15505872.html",
-      "publish_time": "2027-01-01",
+      "publish_time": "2027-01-02",
       "category": "AI 产业",
       "summary": "0的发布——在这之后，中文在线坚定了要追赶AI短剧产能的目标 | 一些中国团队在海外推出短剧平台，更多团队在国内拍摄外语短剧，再将内容输送到海外",
       "importance_score": 8
